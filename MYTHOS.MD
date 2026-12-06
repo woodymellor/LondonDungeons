@@ -1,5 +1,7 @@
 # Mythos — Modular Solo Narrative Engine
 
+> LondonDungeons note (6 December 2026): retained as an optional narrative design from the parent Iron Journal fork. It is not implemented or required for the initial tactical game. See [LondonDungeons design](LONDONDUNGEONS.MD).
+
 > **Status:** Design notes / working specification, 26 November 2026. This describes our agreed direction, not a finished ruleset. Numerical examples and proposed procedures are **illustrative**, not confirmed mechanics.
 
 ## At a glance
