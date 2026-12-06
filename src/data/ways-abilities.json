@@ -1,7 +1,7 @@
 {
   "source": "Riftbreakers 2e, pp. 16–51",
   "rangeSystem": "Original abstract zones; utility ranges in metres or as specified",
-  "status": "Metadata index; mechanical effect summaries pending",
+  "status": "180 indexed abilities; Arcane effects reviewed; remaining effects pending",
   "cards": [
     {
       "id": "arcane-arcane-blast",
@@ -12,7 +12,8 @@
       "range": "0-2",
       "action": "Standard Action",
       "defense": "Agility",
-      "sourcePage": 16
+      "sourcePage": 16,
+      "effect": "One target takes D8+2 Arcane damage."
     },
     {
       "id": "arcane-arcane-empowerment",
@@ -23,7 +24,8 @@
       "range": "Self",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 16
+      "sourcePage": 16,
+      "effect": "Until combat ends, convert all your damage to Arcane and add 1."
     },
     {
       "id": "arcane-corrosive-missile",
@@ -34,7 +36,8 @@
       "range": "0-3",
       "action": "Standard Action",
       "defense": "Agility",
-      "sourcePage": 16
+      "sourcePage": 16,
+      "effect": "D10 Acid damage plus 2 Acid each round; Endurance success prevents ongoing damage. Target loses 1 Protection."
     },
     {
       "id": "arcane-force-ball",
@@ -45,7 +48,8 @@
       "range": "0-1",
       "action": "Standard Action",
       "defense": "Agility",
-      "sourcePage": 17
+      "sourcePage": 17,
+      "effect": "Primary target: 2D8+2 Arcane; other targets in range: D8 Arcane."
     },
     {
       "id": "arcane-interference",
@@ -56,7 +60,8 @@
       "range": "0-3",
       "action": "Standard Action",
       "defense": "Tenacity",
-      "sourcePage": 17
+      "sourcePage": 17,
+      "effect": "Curse target: −20 to actions for D4 rounds."
     },
     {
       "id": "arcane-power-burst",
@@ -67,7 +72,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": "Agility",
-      "sourcePage": 17
+      "sourcePage": 17,
+      "effect": "D6+2 Arcane damage to every target in range."
     },
     {
       "id": "arcane-shield",
@@ -78,7 +84,8 @@
       "range": "Self",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 17
+      "sourcePage": 17,
+      "effect": "+10 Parry until combat ends; incompatible with a physical shield."
     },
     {
       "id": "arcane-slumber",
@@ -89,7 +96,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": "Tenacity (Demanding)",
-      "sourcePage": 17
+      "sourcePage": 17,
+      "effect": "Targets in range become Asleep; loud sound, attacks or violent movement wake them."
     },
     {
       "id": "arcane-telekinetic-push",
@@ -100,7 +108,8 @@
       "range": "0-2",
       "action": "Standard Action",
       "defense": "Tenacity",
-      "sourcePage": 17
+      "sourcePage": 17,
+      "effect": "Push one target in any direction; 2D10 Force damage and Prone."
     },
     {
       "id": "arcane-create-light",
@@ -111,7 +120,8 @@
       "range": "2 m.",
       "action": null,
       "defense": null,
-      "sourcePage": 18
+      "sourcePage": 18,
+      "effect": "Create one following light orb illuminating 10 m until dismissed."
     },
     {
       "id": "arcane-feather-s-fall",
@@ -122,7 +132,8 @@
       "range": "2 m",
       "action": null,
       "defense": null,
-      "sourcePage": 18
+      "sourcePage": 18,
+      "effect": "Target falls safely at a slow rate from any height."
     },
     {
       "id": "arcane-levitate",
@@ -133,7 +144,8 @@
       "range": "Self",
       "action": null,
       "defense": null,
-      "sourcePage": 18
+      "sourcePage": 18,
+      "effect": "Rise vertically at walking speed without height limit; concentration prevents other complex actions."
     },
     {
       "id": "arcane-portal",
@@ -144,7 +156,8 @@
       "range": "100 km",
       "action": null,
       "defense": null,
-      "sourcePage": 18
+      "sourcePage": 18,
+      "effect": "Linked portals last 1 minute; destination must be familiar or visible. Once per 24 hours."
     },
     {
       "id": "arcane-summon-astral-companion",
@@ -156,7 +169,8 @@
       "action": null,
       "defense": null,
       "sourcePage": 18,
-      "otherCost": "Requires spending 100⟑"
+      "otherCost": "Requires spending 100⟑",
+      "effect": "Spend 100 currency to bind one independent astral companion, commanded telepathically. Rolls initiative; returns to astral at 0 HP. Summon, absorb or release outside combat only. See p. 225."
     },
     {
       "id": "arcane-telekinesis",
@@ -167,7 +181,8 @@
       "range": "10 m",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 18
+      "sourcePage": 18,
+      "effect": "Manipulate or transport an object up to 5 kg over up to 10 m."
     },
     {
       "id": "arrow-aim",
