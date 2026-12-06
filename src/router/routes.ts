@@ -39,6 +39,8 @@ const routes: RouteRecordRaw[] = [
 
   { path: '/cards', component: () => import('layouts/MainLayout.vue'), children: [{ path: '', component: () => import('pages/Cards.vue') }] },
 
+  { path: '/loadout', component: () => import('layouts/MainLayout.vue'), children: [{ path: '', component: () => import('pages/Loadout.vue') }] },
+
   // Always leave this as last one,
   // but you can also remove it
   {
