@@ -1,7 +1,7 @@
 {
   "source": "Riftbreakers 2e, pp. 16–51",
   "rangeSystem": "Original abstract zones; utility ranges in metres or as specified",
-  "status": "180 indexed abilities; Arcane, Arrow and Bastion effects reviewed; remaining effects pending",
+  "status": "180 indexed abilities; Arcane, Arrow, Bastion, Blade and Death effects reviewed; remaining effects pending",
   "cards": [
     {
       "id": "arcane-arcane-blast",
@@ -553,7 +553,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": "Agility",
-      "sourcePage": 25
+      "sourcePage": 25,
+      "effect": "Requires bladed weapon. All targets in range take D8+2 Slashing."
     },
     {
       "id": "blade-controlled-frenzy",
@@ -564,7 +565,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": "Agility",
-      "sourcePage": 25
+      "sourcePage": 25,
+      "effect": "Free bladed Weapon Strike against every target in range; damaged targets are Dazed for 2 rounds."
     },
     {
       "id": "blade-counterattack",
@@ -575,7 +577,8 @@
       "range": "0",
       "action": "Reaction",
       "defense": null,
-      "sourcePage": 25
+      "sourcePage": 25,
+      "effect": "After successful parry, make a free bladed Weapon Strike against attacker."
     },
     {
       "id": "blade-defensive-stance",
@@ -586,7 +589,8 @@
       "range": "Self",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 26
+      "sourcePage": 26,
+      "effect": "+10 Parry for D4+1 rounds."
     },
     {
       "id": "blade-demonstrate-superiority",
@@ -597,7 +601,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": "Tenacity",
-      "sourcePage": 26
+      "sourcePage": 26,
+      "effect": "Until combat ends: +20 Weapon Skill for you, −10 Combat Skill for target."
     },
     {
       "id": "blade-double-strike",
@@ -608,7 +613,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 26
+      "sourcePage": 26,
+      "effect": "Requires a blade in each hand. Make two free Weapon Strikes."
     },
     {
       "id": "blade-evasive-strike",
@@ -619,7 +625,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 26
+      "sourcePage": 26,
+      "effect": "Free bladed Weapon Strike; deal weapon damage and gain +10 Agility until next turn."
     },
     {
       "id": "blade-fate-strike",
@@ -630,7 +637,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 26
+      "sourcePage": 26,
+      "effect": "Free bladed Weapon Strike with extra D6 Piercing; target cannot defend."
     },
     {
       "id": "blade-masterful-defense",
@@ -641,7 +649,8 @@
       "range": "0",
       "action": "Reaction",
       "defense": null,
-      "sourcePage": 26
+      "sourcePage": 26,
+      "effect": "After enemy misses you, gain +20 on your next attack against that enemy."
     },
     {
       "id": "blade-play-opponent",
@@ -652,7 +661,8 @@
       "range": "0-1",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 26
+      "sourcePage": 26,
+      "effect": "Force target to attack another target of your choice within its range."
     },
     {
       "id": "blade-projected-strike",
@@ -663,7 +673,8 @@
       "range": "0-2",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 27
+      "sourcePage": 27,
+      "effect": "Make a free bladed Weapon Strike."
     },
     {
       "id": "blade-shake-it-off",
@@ -674,7 +685,8 @@
       "range": "Self",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 27
+      "sourcePage": 27,
+      "effect": "Remove all harmful conditions and status effects affecting you."
     },
     {
       "id": "blade-sweeping-whirlwind",
@@ -685,7 +697,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 27
+      "sourcePage": 27,
+      "effect": "Successful Bladed Weapons check deals weapon damage to all targets in range and makes them Prone."
     },
     {
       "id": "blade-weave",
@@ -696,7 +709,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 27
+      "sourcePage": 27,
+      "effect": "Disengage and move freely for rest of combat; +1 Protection."
     },
     {
       "id": "blade-summon-blade",
@@ -708,7 +722,8 @@
       "action": null,
       "defense": null,
       "sourcePage": 27,
-      "otherCost": "Requires spending 100⟑"
+      "otherCost": "Requires spending 100⟑",
+      "effect": "Spend 100 currency to conjure a blade usable only by you. One-handed strike: 3D4+2 Arcane; two-handed: 3D6 Arcane. Subsequently summon or dismiss at will."
     },
     {
       "id": "death-blight",
@@ -719,7 +734,8 @@
       "range": "0-3",
       "action": "Standard Action",
       "defense": "Endurance",
-      "sourcePage": 28
+      "sourcePage": 28,
+      "effect": "Target becomes Cursed and takes 2 Necrotic per round."
     },
     {
       "id": "death-bone-armor",
@@ -730,7 +746,8 @@
       "range": "Self",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 28
+      "sourcePage": 28,
+      "effect": "+1 Protection until combat ends; does not stack with similar abilities."
     },
     {
       "id": "death-bone-splinters",
@@ -741,7 +758,8 @@
       "range": "0-1",
       "action": "Standard Action",
       "defense": "Endurance",
-      "sourcePage": 28
+      "sourcePage": 28,
+      "effect": "Three bone projectiles deal D8 Necrotic each to up to three targets in range."
     },
     {
       "id": "death-chill-of-death",
@@ -752,7 +770,8 @@
       "range": "0-2",
       "action": "Standard Action",
       "defense": "Endurance",
-      "sourcePage": 29
+      "sourcePage": 29,
+      "effect": "D6 Necrotic and Freezing."
     },
     {
       "id": "death-death-bolt",
@@ -763,7 +782,8 @@
       "range": "0-3",
       "action": "Standard Action",
       "defense": "Endurance",
-      "sourcePage": 29
+      "sourcePage": 29,
+      "effect": "D6 Necrotic damage."
     },
     {
       "id": "death-death-ward",
@@ -774,7 +794,8 @@
       "range": "0-2",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 29
+      "sourcePage": 29,
+      "effect": "Ward yourself or ally: if reduced to 0 HP, remain at 1 instead."
     },
     {
       "id": "death-deflect-pain",
@@ -785,7 +806,8 @@
       "range": "0-2",
       "action": "Reaction",
       "defense": null,
-      "sourcePage": 29
+      "sourcePage": 29,
+      "effect": "Redirect an incoming attack to a different target within range."
     },
     {
       "id": "death-drain-lifeforce",
@@ -796,7 +818,8 @@
       "range": "0-2",
       "action": "Standard Action",
       "defense": "Tenacity",
-      "sourcePage": 29
+      "sourcePage": 29,
+      "effect": "D6 Necrotic; heal half damage inflicted."
     },
     {
       "id": "death-fill-with-dread",
@@ -807,7 +830,8 @@
       "range": "0-1",
       "action": "Standard Action",
       "defense": "Tenacity",
-      "sourcePage": 29
+      "sourcePage": 29,
+      "effect": "Apply Frightened (20)."
     },
     {
       "id": "death-hemorrhage",
@@ -818,7 +842,8 @@
       "range": "0-1",
       "action": "Standard Action",
       "defense": "Endurance (Demanding)",
-      "sourcePage": 29
+      "sourcePage": 29,
+      "effect": "Apply Bleeding (1)."
     },
     {
       "id": "death-necrotic-affinity",
@@ -829,7 +854,8 @@
       "range": "Self",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 29
+      "sourcePage": 29,
+      "effect": "Necrotic damage restores you until combat ends."
     },
     {
       "id": "death-negate-undeath",
@@ -840,7 +866,8 @@
       "range": "0-2",
       "action": "Standard Action",
       "defense": "Tenacity",
-      "sourcePage": 29
+      "sourcePage": 29,
+      "effect": "Undead target has Disadvantage on all checks for 2 rounds."
     },
     {
       "id": "death-raise-skeleton",
@@ -851,7 +878,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 30
+      "sourcePage": 30,
+      "effect": "Summon one Skeleton until combat ends; acts independently, obeys telepathic commands. See p. 286."
     },
     {
       "id": "death-reap",
@@ -862,7 +890,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 30
+      "sourcePage": 30,
+      "effect": "Free melee Weapon Strike for normal damage; recover D10 HP if target dies."
     },
     {
       "id": "death-relentless-march-of-death",
@@ -873,7 +902,8 @@
       "range": "0-2",
       "action": "Standard Action",
       "defense": "Endurance",
-      "sourcePage": 30
+      "sourcePage": 30,
+      "effect": "Deal 1 Necrotic; increase damage by 1 each use, reset after combat."
     },
     {
       "id": "devastation-bash",
