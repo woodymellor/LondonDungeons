@@ -151,7 +151,7 @@
       </q-list>
     </q-drawer>
 
-    <q-drawer show-if-above v-model="rightDrawerOpen" side="right" :width="width" bordered id="rightDrawer">
+    <q-drawer v-model="rightDrawerOpen" side="right" :width="width" bordered id="rightDrawer">
       <!-- right drawer content -->
       <div class="row">
         <q-expansion-item class="col-12" id="oracles">
