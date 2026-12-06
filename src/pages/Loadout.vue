@@ -5,7 +5,7 @@
  <div class="text-h6 q-mt-md">Loadout · {{ deck.length }}/12</div>
  <q-linear-progress :value="deck.length/12" color="positive" class="q-my-sm"/>
  <div class="slots">
- <div v-for="n in 12" :key="n" class="slot">
+ <div v-for="n in 12" :key="n" class="slot" :style="slotStyle(deck[n-1])">
  <span class="text-caption">{{ n }}</span>
  <template v-if="deck[n-1]"><span>{{ lookup(deck[n-1]).name }}</span><q-btn flat dense round icon="close" size="sm" :disable="active" @click="deck.splice(n-1,1)" /></template>
  <span v-else class="text-grey">Empty</span>
@@ -65,6 +65,8 @@ export default defineComponent({
  const search=ref('');
  const message=ref('Saved locally on this device.');
  const key=computed(()=> 'LondonDungeons.loadout.v1.'+String(config.data.current));
+ const palette={Arcane:"#a78bfa",Arrow:"#86b879",Bastion:"#a8b7c7",Blade:"#e0b47a",Death:"#a3b65d",Devastation:"#65c8dd",Elemental:"#e27965",Might:"#c99b64",Restoration:"#f0d98c",Ritual:"#ce94d6",Shadow:"#9b92b9",Time:"#73bfb5"};
+ const slotStyle=(id)=>{const card=cards.find(c=>c.id===id);const color=card&&palette[card.way];return color?{backgroundImage:`linear-gradient(${color}38,${color}38)`,boxShadow:`inset 3px 0 ${color}99`}:{};};
  const lookup=(id)=>cards.find(c=>c.id===id)||{name:'Unknown ability'};
  const eligible=(id)=>cards.some(c=>c.id===id&&selected.value.includes(c.way));
  const prune=()=>{selected.value=selected.value.slice(0,2);known.value=known.value.filter(eligible);deck.value=deck.value.filter(id=>known.value.includes(id));};
@@ -92,7 +94,7 @@ export default defineComponent({
  const resolvePrime=(success)=>{if(pending.value===null)return;const slot=pending.value,id=combatDeck.value[slot];if(success){combatDeck.value=combatDeck.value.map(x=>x===id?'__weapon__':x);combatLog.value='Prime succeeded: all copies replaced by Weapon Strike.';}else{combatDeck.value[slot]=null;combatLog.value='Prime failed: one copy removed for this combat.';}pending.value=null;};
  const nextRound=()=>{if(pending.value!==null)return;hand.value=hand.value.filter(slot=>!spent.value.includes(slot));spent.value=[];snapshots.value={};round.value+=1;aether.value=10;draw();combatLog.value='Aether restored; hand replenished.';};
  watch(key,endCombat);
- return {randomLoadout,selected,known,deck,search,message,ways,label,lookup,prune,count,add,remove,toggleKnown,disableWay,available,art,active,round,aether,hand,spent,pending,combatLog,combatCard,startCombat,endCombat,discard,play,resolvePrime,nextRound};
+ return {slotStyle,randomLoadout,selected,known,deck,search,message,ways,label,lookup,prune,count,add,remove,toggleKnown,disableWay,available,art,active,round,aether,hand,spent,pending,combatLog,combatCard,startCombat,endCombat,discard,play,resolvePrime,nextRound};
  }
 });
 </script>
