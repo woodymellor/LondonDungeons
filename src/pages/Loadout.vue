@@ -1,7 +1,7 @@
 <template>
 <q-page padding>
  <div class="text-h5 q-mb-md">Loadout</div>
- <q-select outlined dense multiple emit-value map-options v-model="selected" :options="ways" :option-disable="disableWay" label="Starting Ways (choose two)" @update:model-value="prune" />
+ <q-select outlined dense multiple emit-value map-options v-model="selected" :options="ways"  :max-values="2" label="Starting Ways (choose two)" @update:model-value="prune" />
  <div class="text-h6 q-mt-md">Loadout · {{ deck.length }}/12</div>
  <q-linear-progress :value="deck.length/12" color="positive" class="q-my-sm"/>
  <div class="slots">
@@ -42,7 +42,7 @@ export default defineComponent({
  setup(){
  const config=useConfig();
  const cards=library.cards;
- const label=(w)=>'Way of '+(w==='Elemental'?'the Elements':['Arcane','Arrow','Bastion','Blade','Shadow'].includes(w)?'the '+w:w);
+ const label=(w)=>{const name=String(w);return `Way of ${name==='Elemental'?'the Elements':['Arcane','Arrow','Bastion','Blade','Shadow'].includes(name)?`the ${name}`:name}`;};
  const ways=Array.from(new Set(cards.map(c=>c.way))).map(value=>({value,label:label(value)}));
  const selected=ref([]), known=ref([]), deck=ref([]);
  const search=ref('');
@@ -60,7 +60,7 @@ export default defineComponent({
  const toggleKnown=(id)=>{if(known.value.includes(id)){known.value=known.value.filter(x=>x!==id);deck.value=deck.value.filter(x=>x!==id);}else if(eligible(id))known.value.push(id);};
  const disableWay=(opt)=>selected.value.length>=2&&!selected.value.includes(opt.value);
  const available=computed(()=>cards.filter(c=>selected.value.includes(c.way)&&[c.name,c.effect,label(c.way)].join(' ').toLowerCase().includes((search.value||'').toLowerCase())));
- const art=(w)=>'/LondonDungeons/'+w.toLowerCase()+'.webp';
+ const art=(w)=>`/LondonDungeons/${String(w).toLowerCase()}.webp`;
  return {selected,known,deck,search,message,ways,label,lookup,prune,count,add,remove,toggleKnown,disableWay,available,art};
  }
 });
