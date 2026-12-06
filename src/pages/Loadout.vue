@@ -50,7 +50,8 @@ export default defineComponent({
  const lookup=(id:string)=>cards.find(c=>c.id===id)||{name:'Unknown ability'};
  const eligible=(id:string)=>cards.some(c=>c.id===id&&selected.value.includes(c.way));
  const prune=()=>{selected.value=selected.value.slice(0,2);known.value=known.value.filter(eligible);deck.value=deck.value.filter(id=>known.value.includes(id));};
- watch(key,()=>{try{const data=JSON.parse(localStorage.getItem(key.value)||'{}');selected.value=Array.isArray(data.selected)?data.selected:[];known.value=Array.isArray(data.known)?data.known:[];deck.value=Array.isArray(data.deck)?data.deck:[];prune();}catch{selected.value=[];known.value=[];deck.value=[];}},{immediate:true});
+ const stringList=(value:unknown):string[]=>Array.isArray(value)?value.filter((item:unknown):item is string=>typeof item==='string'):[];
+ watch(key,()=>{try{const data=JSON.parse(localStorage.getItem(key.value)||'{}') as {selected?:unknown;known?:unknown;deck?:unknown};selected.value=stringList(data.selected);known.value=stringList(data.known);deck.value=stringList(data.deck);prune();}catch{selected.value=[];known.value=[];deck.value=[];}},{immediate:true});
  watch([selected,known,deck],()=>{try{localStorage.setItem(key.value,JSON.stringify({selected:selected.value,known:known.value,deck:deck.value}));message.value='Saved locally on this device.';}catch{message.value='Unable to save locally.';}},{deep:true});
  const count=(id:string)=>deck.value.filter(x=>x===id).length;
  const add=(id:string)=>{if(known.value.includes(id)&&eligible(id)&&deck.value.length<12&&count(id)<3&&cards.some(c=>c.id===id&&c.type!=='utility'))deck.value.push(id);};
