@@ -10,7 +10,7 @@
  <template v-if="deck[n-1]"><span>{{ lookup(deck[n-1]).name }}</span><q-btn flat dense round icon="close" size="sm" :disable="active" @click="deck.splice(n-1,1)" /></template>
  <span v-else class="text-grey">Empty</span>
  </div></div>
- <div class="row items-center q-my-md"><div class="text-caption col">{{ message }}</div><q-btn flat label="Clear loadout" @click="deck=[]" :disable="active||!deck.length"/></div>
+ <div class="row items-center q-my-md"><div class="text-caption col">{{ message }}</div><q-btn flat icon="casino" label="Random loadout" :disable="active||selected.length!==2" @click="randomLoadout"/><q-btn flat label="Clear loadout" @click="deck=[]" :disable="active||!deck.length"/></div>
  <section class="combat-panel q-my-md q-pa-md">
  <div class="row items-center justify-between"><div class="text-h6">Combat hand <span v-if="active">· Round {{ round }}</span></div><q-btn v-if="!active" color="primary" label="Start combat" :disable="deck.length!==12" @click="startCombat"/><q-btn v-else flat label="End combat" @click="endCombat"/></div>
  <div v-if="!active" class="text-caption">Fill all 12 slots to start a practice encounter.</div>
@@ -71,6 +71,7 @@ export default defineComponent({
  const stringList=(value)=>Array.isArray(value)?value.filter(item=>typeof item==="string"):[];
  watch(key,()=>{try{const data=JSON.parse(localStorage.getItem(key.value)||'{}');selected.value=stringList(data.selected);known.value=stringList(data.known);deck.value=stringList(data.deck);prune();}catch{selected.value=[];known.value=[];deck.value=[];}},{immediate:true});
  watch([selected,known,deck],()=>{try{localStorage.setItem(key.value,JSON.stringify({selected:selected.value,known:known.value,deck:deck.value}));message.value='Saved locally on this device.';}catch{message.value='Unable to save locally.';}},{deep:true});
+ const randomLoadout=()=>{if(active.value||selected.value.length!==2)return;const pool=cards.filter(c=>selected.value.includes(c.way)&&c.type!=='utility');const knownPool=pool.filter(c=>known.value.includes(c.id));const choices=knownPool.length>=4?knownPool:pool;const slots=choices.flatMap(c=>[c.id,c.id,c.id]);const result=[];while(result.length<12&&slots.length){const i=Math.floor(Math.random()*slots.length);result.push(slots.splice(i,1)[0]);}if(result.length!==12)return;known.value=Array.from(new Set([...known.value,...result]));deck.value=result;};
  const count=(id)=>deck.value.filter(x=>x===id).length;
  const add=(id)=>{if(known.value.includes(id)&&eligible(id)&&deck.value.length<12&&count(id)<3&&cards.some(c=>c.id===id&&c.type!=='utility'))deck.value.push(id);};
  const remove=(id)=>{const i=deck.value.lastIndexOf(id);if(i>=0)deck.value.splice(i,1);};
@@ -91,7 +92,7 @@ export default defineComponent({
  const resolvePrime=(success)=>{if(pending.value===null)return;const slot=pending.value,id=combatDeck.value[slot];if(success){combatDeck.value=combatDeck.value.map(x=>x===id?'__weapon__':x);combatLog.value='Prime succeeded: all copies replaced by Weapon Strike.';}else{combatDeck.value[slot]=null;combatLog.value='Prime failed: one copy removed for this combat.';}pending.value=null;};
  const nextRound=()=>{if(pending.value!==null)return;hand.value=hand.value.filter(slot=>!spent.value.includes(slot));spent.value=[];snapshots.value={};round.value+=1;aether.value=10;draw();combatLog.value='Aether restored; hand replenished.';};
  watch(key,endCombat);
- return {selected,known,deck,search,message,ways,label,lookup,prune,count,add,remove,toggleKnown,disableWay,available,art,active,round,aether,hand,spent,pending,combatLog,combatCard,startCombat,endCombat,discard,play,resolvePrime,nextRound};
+ return {randomLoadout,selected,known,deck,search,message,ways,label,lookup,prune,count,add,remove,toggleKnown,disableWay,available,art,active,round,aether,hand,spent,pending,combatLog,combatCard,startCombat,endCombat,discard,play,resolvePrime,nextRound};
  }
 });
 </script>
