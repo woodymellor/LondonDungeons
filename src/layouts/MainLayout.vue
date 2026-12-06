@@ -32,6 +32,7 @@
         <q-route-tab to="/encounter" label="Encounter" />
         <q-route-tab to="/world" label="World" />
         <q-route-tab to="/cards" label="Cards" />
+        <q-route-tab to="/loadout" label="Loadout" />
       </q-tabs>
     </q-header>
 
