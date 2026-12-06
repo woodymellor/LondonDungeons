@@ -1,16 +1,33 @@
 <template>
 <q-page padding>
  <div class="text-h5 q-mb-md">Loadout</div>
- <q-select outlined dense multiple emit-value map-options v-model="selected" :options="ways"  :max-values="2" label="Starting Ways (choose two)" @update:model-value="prune" />
+ <q-select outlined dense multiple emit-value map-options v-model="selected" :disable="active" :options="ways"  :max-values="2" label="Starting Ways (choose two)" @update:model-value="prune" />
  <div class="text-h6 q-mt-md">Loadout · {{ deck.length }}/12</div>
  <q-linear-progress :value="deck.length/12" color="positive" class="q-my-sm"/>
  <div class="slots">
  <div v-for="n in 12" :key="n" class="slot">
  <span class="text-caption">{{ n }}</span>
- <template v-if="deck[n-1]"><span>{{ lookup(deck[n-1]).name }}</span><q-btn flat dense round icon="close" size="sm" @click="deck.splice(n-1,1)" /></template>
+ <template v-if="deck[n-1]"><span>{{ lookup(deck[n-1]).name }}</span><q-btn flat dense round icon="close" size="sm" :disable="active" @click="deck.splice(n-1,1)" /></template>
  <span v-else class="text-grey">Empty</span>
  </div></div>
- <div class="row items-center q-my-md"><div class="text-caption col">{{ message }}</div><q-btn flat label="Clear loadout" @click="deck=[]" :disable="!deck.length"/></div>
+ <div class="row items-center q-my-md"><div class="text-caption col">{{ message }}</div><q-btn flat label="Clear loadout" @click="deck=[]" :disable="active||!deck.length"/></div>
+ <section class="combat-panel q-my-md q-pa-md">
+ <div class="row items-center justify-between"><div class="text-h6">Combat hand <span v-if="active">· Round {{ round }}</span></div><q-btn v-if="!active" color="primary" label="Start combat" :disable="deck.length!==12" @click="startCombat"/><q-btn v-else flat label="End combat" @click="endCombat"/></div>
+ <div v-if="!active" class="text-caption">Fill all 12 slots to start a practice encounter.</div>
+ <template v-else>
+ <div class="row items-center q-my-sm"><div class="text-subtitle1 col">Aether {{ aether }}/10</div><q-btn color="primary" label="Next round" :disable="pending!==null" @click="nextRound"/></div>
+ <q-linear-progress :value="aether/10" color="cyan" class="q-mb-md"/>
+ <div class="hand-grid">
+ <q-card v-for="slot in hand" :key="slot" flat bordered class="ability">
+ <img v-if="combatCard(slot).way" :src="art(combatCard(slot).way)" :alt="combatCard(slot).way"/>
+ <q-card-section class="q-pa-sm"><div class="text-caption">{{ combatCard(slot).type }} · {{ combatCard(slot).aether }} Aether</div><div class="name">{{ combatCard(slot).name }}</div><div class="text-caption">Range: {{ combatCard(slot).range || '—' }}</div><div class="q-mt-sm">{{ combatCard(slot).effect }}</div></q-card-section>
+ <q-card-actions><q-btn flat color="cyan" label="Play" :disable="pending!==null||aether<combatCard(slot).aether" @click="play(slot)"/><q-btn flat label="Discard" :disable="pending!==null" @click="discard(slot)"/></q-card-actions>
+ </q-card>
+ </div>
+ <div v-if="pending!==null" class="q-pa-sm q-mt-sm">Prime ability outcome: <q-btn flat color="positive" label="Success" @click="resolvePrime(true)"/><q-btn flat color="negative" label="Failure" @click="resolvePrime(false)"/></div>
+ <div class="text-caption q-mt-sm">{{ combatLog }}</div>
+ </template>
+ </section>
  <div class="text-h6">Ability pool</div>
  <div class="text-caption q-mb-sm">Select known abilities before adding them to your loadout. {{ known.length }} known.</div>
  <q-input outlined dense clearable v-model="search" label="Search abilities" class="q-mb-md"/>
@@ -25,8 +42,8 @@
  <div class="q-mt-sm">{{ card.effect }}</div>
  </q-card-section>
  <q-card-actions class="justify-between">
- <q-checkbox dense :model-value="known.includes(card.id)" @update:model-value="toggleKnown(card.id)" label="Known"/>
- <template v-if="card.type!=='utility'"><q-btn flat dense round icon="remove" :disable="count(card.id)===0" @click="remove(card.id)"/><span>{{ count(card.id) }}/3</span><q-btn flat dense round icon="add" :disable="!known.includes(card.id)||count(card.id)>=3||deck.length>=12" @click="add(card.id)"/></template>
+ <q-checkbox dense :disable="active" :model-value="known.includes(card.id)" @update:model-value="toggleKnown(card.id)" label="Known"/>
+ <template v-if="card.type!=='utility'"><q-btn flat dense round icon="remove" :disable="active||count(card.id)===0" @click="remove(card.id)"/><span>{{ count(card.id) }}/3</span><q-btn flat dense round icon="add" :disable="active||!known.includes(card.id)||count(card.id)>=3||deck.length>=12" @click="add(card.id)"/></template>
  <span v-else class="text-caption">Utility</span>
  </q-card-actions>
  </q-card>
@@ -61,10 +78,22 @@ export default defineComponent({
  const disableWay=(opt)=>selected.value.length>=2&&!selected.value.includes(opt.value);
  const available=computed(()=>cards.filter(c=>selected.value.includes(c.way)&&[c.name,c.effect,label(c.way)].join(' ').toLowerCase().includes((search.value||'').toLowerCase())));
  const art=(w)=>`/LondonDungeons/${String(w).toLowerCase()}.webp`;
- return {selected,known,deck,search,message,ways,label,lookup,prune,count,add,remove,toggleKnown,disableWay,available,art};
+ const active=ref(false), round=ref(0), aether=ref(10), hand=ref([]), combatDeck=ref([]), pending=ref(null), combatLog=ref('');
+ const weapon={name:'Weapon Strike',way:'',type:'combat',aether:3,range:'Weapon range',effect:'Resolve using your equipped weapon. Cost provisional until equipment integration.'};
+ const combatCard=(slot)=>combatDeck.value[slot]==='__weapon__'?weapon:cards.find(c=>c.id===combatDeck.value[slot])||weapon;
+ const draw=()=>{while(hand.value.length<5){const availableSlots=combatDeck.value.map((id,index)=>index).filter(index=>combatDeck.value[index]!==null&&!hand.value.includes(index));if(!availableSlots.length)break;hand.value.push(availableSlots[Math.floor(Math.random()*availableSlots.length)]);}};
+ const startCombat=()=>{if(deck.value.length!==12)return;combatDeck.value=[...deck.value];hand.value=[];round.value=1;aether.value=10;pending.value=null;active.value=true;draw();combatLog.value='Combat started. Draw five cards.';};
+ const endCombat=()=>{active.value=false;pending.value=null;hand.value=[];combatDeck.value=[];};
+ const discard=(slot)=>{hand.value=hand.value.filter(x=>x!==slot);};
+ const play=(slot)=>{const card=combatCard(slot);if(pending.value!==null||!hand.value.includes(slot)||aether.value<card.aether)return;aether.value-=card.aether;discard(slot);combatLog.value=String(card.name)+' played.';if(card.type==='prime')pending.value=slot;};
+ const resolvePrime=(success)=>{if(pending.value===null)return;const slot=pending.value,id=combatDeck.value[slot];if(success){combatDeck.value=combatDeck.value.map(x=>x===id?'__weapon__':x);combatLog.value='Prime succeeded: all copies replaced by Weapon Strike.';}else{combatDeck.value[slot]=null;combatLog.value='Prime failed: one copy removed for this combat.';}pending.value=null;};
+ const nextRound=()=>{if(pending.value!==null)return;round.value+=1;aether.value=10;draw();combatLog.value='Aether restored; hand replenished.';};
+ watch(key,endCombat);
+ return {selected,known,deck,search,message,ways,label,lookup,prune,count,add,remove,toggleKnown,disableWay,available,art,active,round,aether,hand,pending,combatLog,combatCard,startCombat,endCombat,discard,play,resolvePrime,nextRound};
  }
 });
 </script>
 <style scoped>
 .slots{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:6px}.slot{display:flex;align-items:center;gap:8px;background:#252a38;color:#eee9df;padding:7px;border-radius:6px;min-height:48px}.slot span:nth-child(2){flex:1;font-size:12px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px}.ability{background:#171b24;color:#eee9df;border-color:#75664d;overflow:hidden;display:flex;flex-direction:column}.ability img{width:100%;height:120px;object-fit:cover}.ability .q-card__section{flex:1;font-size:13px}.name{font-family:Georgia,serif;font-weight:bold;font-size:17px;color:#e2cda4}
+.combat-panel{border:1px solid #75664d;border-radius:8px;background:#222733}.hand-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:8px}
 </style>
