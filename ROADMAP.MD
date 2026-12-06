@@ -1,41 +1,19 @@
-# Iron Journal — Roadmap
-
-## Objective
-Maintain a personal, hosted fork of Iron Journal V2 for the original Ironsworn and Delve setting and rules, borrowing useful campaign-management features from Stargazer (Starforged) without switching systems.
+# LondonDungeons — Roadmap
 
 ## Approach
-- Fork first, modify incrementally; do not rebuild from scratch.
-- Prioritise a working, playable version within roughly two hours of initial development, rather than an extended planning or redesign exercise.
-- Preserve existing functionality, campaign data, import/export and attribution. Keep changes small and test after each deployment.
-- Use GitHub Pages and automated builds; no new backend, database service, login or subscription.
+Keep development incremental and playable. Reuse Iron Journal infrastructure, avoid unnecessary backend services and keep Google Earth Pro separate initially. Preserve existing data and attribution.
 
-## Priorities
-1. **Baseline deployment — completed:** host Iron Journal V2 unchanged in gameplay terms; confirm browser functionality before adding features.
-2. **Clocks — implemented, user-confirmed working:** add Stargazer-style campaign clocks for independent developments (e.g. approaching winter, rival clan preparations). Proposed controls: named clocks, configurable segment count, increment/decrement and reset; persist with campaign data and preserve backup compatibility. Stargazer source inspected; campaign-wide clocks implemented.
-3. **Narrative organisation — proposed, not committed:** seasons, episodes and scenes; episodes behave like main story quests, with optional side quests and free play between them.
-4. **Parallel storylines — proposed:** track multiple independent threads and their progress; allow switching between them.
-5. **Random connections — proposed:** select existing NPCs, locations and story threads to generate surprises; consider scoped random pools (episode, season, entire campaign).
-6. **Custom oracles and generators — proposed:** extend existing tools where useful.
+## Ordered priorities
+1. Complete and audit all 180 ability cards. Done: Arcane, Arrow, Bastion, Blade, Death (75/180). Next: Devastation, Elemental, Might, Restoration, Ritual, Shadow, Time.
+2. Character ability pools and 12-slot loadout builder (up to three copies of an ability; source rules to be verified during implementation).
+3. Five-card combat hand, draw/discard/replenishment, 10 Aether per round, weapon abilities and Prime restrictions.
+4. Party and encounter redesign: multiple PCs, HP, Aether, protection, conditions, attack/damage rolls and monster AI.
+5. Ker Nethalas-inspired exploration: corridor/room reveal checks, POI interactions, tension, loot and overseers.
+6. Equipment, consumables, progression and quests.
+7. Polish branding, mobile layout, save/export compatibility and regression testing throughout.
 
-## Completed gameplay and UI enhancements
-- Encounter tab with linked PC, action rolls, initiative, momentum burn, multiple manually entered foes and progress rolls; user-confirmed working.
-- Menace tracks enabled for regular Challenges progress tracks and Encounter foes.
-- Ascending filled resource bars shared between Character and Encounter; user responded positively to the change.
+## Completed
+Separate repository and Pages deployment; 180-card index; searchable Cards tab; dark fantasy card styling; 75 effect summaries.
 
-## Additional changes
-- Intro splash animation removed; genuine loading indicator retained.
-- Google Drive integration deferred; retain local autosave and JSON backups.
-
-## Possible encounter refinements (not committed)
-- Predefined foe bestiary and encounter selection; multiple saved encounters if useful.
-- Verify mobile layout, persistence and backup restoration.
-
-## Separate future project
-An Everspark companion inspired by Iron Journal is a possible separate project, not a requirement for this fork. Reuse system-independent components where practical. Avoid changing Ironsworn rules or expanding scope before the initial version is playable.
-
-## References
-- Upstream: https://github.com/nboughton/iron-journal
-- Original V2: https://nboughton.uk/apps/iron-journal/
-- Stargazer: https://nboughton.uk/apps/stargazer/
-- Personal deployment: https://woodymellor.github.io/iron-journal/
-- See CURRENTSTATE.MD for implementation status.
+## Deferred / undecided
+Grid movement and range conversion, party size and balance, precise exploration probabilities, crafting, gathering, automatic mapping/LOS, individual card illustrations, Mythos integration. Do not treat proposed mechanics as implemented. See LONDONDUNGEONS.MD and CURRENTSTATE.MD.
