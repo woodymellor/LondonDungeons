@@ -1,40 +1,17 @@
-# Iron Journal (iron-journal)
+# LondonDungeons
 
-App for journalling solo Ironsworn campaigns
+A solo dark-fantasy RPG companion designed to turn exploration of real London into playable adventures while studying the Knowledge of London.
 
-## Install the dependencies
-```bash
-yarn
-```
+[Launch LondonDungeons](https://woodymellor.github.io/LondonDungeons/) · [Ability cards](https://woodymellor.github.io/LondonDungeons/#/cards)
 
-### Start the app in development mode (hot-code reloading, error reporting, etc.)
-```bash
-quasar dev
-```
+## Documentation
+- [Game design](LONDONDUNGEONS.MD)
+- [Current implementation](CURRENTSTATE.MD)
+- [Development roadmap](ROADMAP.MD)
+- [Mythos narrative engine (optional design)](MYTHOS.MD)
 
-### Lint the files
-```bash
-yarn run lint
-```
+## Development
+Vue 3, Quasar, TypeScript, Pinia, Dexie and Yarn. Install with `yarn`, develop with `yarn quasar dev`, lint with `yarn run lint`, build the PWA with `yarn quasar build -m pwa`. GitHub Actions deploys main to GitHub Pages.
 
-### Build the app for production
-```bash
-quasar build
-```
-
-### Customize the configuration
-See [Configuring quasar.conf.js](https://v2.quasar.dev/quasar-cli/quasar-conf-js).
-
-## Live web application
-
-[Launch Iron Journal](https://woodymellor.github.io/iron-journal/)
-
-## Personal fork enhancements
-
-- Faster startup without the animated splash.
-- Campaign clocks with manual and probability-based advancement.
-- Encounter tab: live PC resources and stats, action rolls, momentum burn, initiative, foe progress and notes.
-- Optional Menace tracks on vows, general progress tracks and encounter foes.
-- Ascending, colour-filled resource bars on Character and Encounter screens: pale red health, blue spirit, yellow supply, primary-colour positive momentum and purple negative momentum.
-
-See [current state](CURRENTSTATE.MD), [roadmap](ROADMAP.MD) and [Mythos design](MYTHOS.MD).
+## Attribution
+Derived from [our Iron Journal fork](https://github.com/woodymellor/iron-journal), originally [Nick Boughton's Iron Journal](https://github.com/nboughton/iron-journal). Retains inherited Ironsworn/Delve functionality and attribution to Shawn Tomkin; see LICENSE.md. New ability mechanics are adapted from Alex T. Blackoath's Riftbreakers 2e (source pages 16–51); use original summaries and UI rather than reproducing book artwork or flavour text. Ker Nethalas, Demeo and Slay the Spire are design influences, not claims of affiliation.
