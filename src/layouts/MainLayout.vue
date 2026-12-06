@@ -31,6 +31,7 @@
         <q-route-tab to="/challenges" label="Challenges" />
         <q-route-tab to="/encounter" label="Encounter" />
         <q-route-tab to="/world" label="World" />
+        <q-route-tab to="/cards" label="Cards" />
       </q-tabs>
     </q-header>
 
