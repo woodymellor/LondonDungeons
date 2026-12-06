@@ -17,7 +17,20 @@
  <template v-else>
  <div class="row items-center q-my-sm"><div class="text-subtitle1 col">Aether {{ aether }}/10</div><q-btn color="primary" label="Next round" :disable="pending!==null" @click="nextRound"/></div>
  <q-linear-progress :value="aether/10" color="cyan" class="q-mb-md"/>
- <div class="hand-grid">
+ <div class="q-mb-md">
+ <div class="row items-center q-gutter-sm"><div class="text-subtitle1 col">Hero · {{ hero.hp }}/{{ hero.max }} HP</div><q-btn flat dense icon="remove" @click="adjustHP(hero,-1)"/><q-btn flat dense icon="add" @click="adjustHP(hero,1)"/><q-btn flat label="Set HP" @click="setHeroHP"/></div>
+ <q-linear-progress :value="hero.hp/hero.max" color="red-5" class="q-mb-sm"/>
+ <div class="row items-center q-gutter-sm"><q-input dense outlined v-model="foeName" label="Enemy name" class="col"/><q-input dense outlined type="number" v-model.number="foeHP" label="HP" style="width:90px"/><q-btn color="secondary" label="Add enemy" @click="addFoe"/></div>
+ <div v-for="foe in foes" :key="foe.id" class="q-my-sm q-pa-sm" style="border:1px solid #75664d;border-radius:6px">
+ <div class="row items-center"><div class="col">{{ foe.name }} · {{ foe.hp }}/{{ foe.max }} HP <span v-if="!foe.hp">· Defeated</span></div><q-btn flat dense icon="remove" @click="adjustHP(foe,-1)"/><q-btn flat dense icon="add" @click="adjustHP(foe,1)"/><q-btn flat dense icon="close" @click="foes=foes.filter(x=>x.id!==foe.id)"/></div>
+ <q-linear-progress :value="foe.hp/foe.max" color="red-5"/>
+ <q-input dense v-model="foe.actions" label="AI actions (one per line, optional)" type="textarea" autogrow/>
+ <q-btn flat dense icon="casino" label="Roll AI" :disable="!foe.hp" @click="rollAI(foe)"/> <span>{{ foe.result }}</span>
+ </div>
+ <div class="row items-center q-gutter-xs q-mt-sm"><q-btn v-for="die in [4,6,8,10,12,20,100]" :key="die" flat dense :label="'D'+die" @click="rollDie(die)"/><span class="text-subtitle2">{{ diceResult }}</span></div>
+ <div v-if="foes.length && foes.every(x=>x.hp===0)" class="text-positive q-mt-sm">Encounter cleared.</div>
+ <div v-if="hero.hp===0" class="text-negative">Hero defeated.</div>
+ </div><div class="hand-grid">
  <q-card v-for="slot in hand" :key="slot" flat bordered class="ability" :class="{ spent: spent.includes(slot) }">
  <img :key="combatCard(slot).way" :src="art(combatCard(slot).way || 'Blade')" :alt="combatCard(slot).name"/>
  <q-card-section class="q-pa-sm"><div class="text-caption">{{ combatCard(slot).type }} · {{ combatCard(slot).aether }} Aether</div><div class="name">{{ combatCard(slot).name }}</div><div class="text-caption">Range: {{ combatCard(slot).range || '—' }}</div><div class="q-mt-sm">{{ combatCard(slot).effect }}</div></q-card-section>
@@ -82,6 +95,12 @@ export default defineComponent({
  const available=computed(()=>cards.filter(c=>selected.value.includes(c.way)&&[c.name,c.effect,label(c.way)].join(' ').toLowerCase().includes((search.value||'').toLowerCase())));
  const art=(w)=>`/LondonDungeons/${String(w).toLowerCase()}.webp`;
  const active=ref(false), round=ref(0), aether=ref(10), hand=ref([]), combatDeck=ref([]), pending=ref(null), combatLog=ref('');
+ const hero=ref({hp:22,max:22}), foes=ref([]), foeName=ref(''), foeHP=ref(12), diceResult=ref('');let foeSerial=0;
+ const adjustHP=(unit,delta)=>{unit.hp=Math.max(0,Math.min(unit.max,unit.hp+delta));};
+ const setHeroHP=()=>{const raw=window.prompt('Maximum hero HP',String(hero.value.max));if(raw===null)return;const n=Math.floor(Number(raw));if(Number.isFinite(n)&&n>0)hero.value={hp:n,max:n};};
+ const addFoe=()=>{const n=Math.floor(Number(foeHP.value));if(!Number.isFinite(n)||n<1)return;foes.value.push({id:++foeSerial,name:String(foeName.value||'Enemy'),hp:n,max:n,actions:'',result:''});foeName.value='';};
+ const rollDie=(die)=>{diceResult.value=`D${die}: ${Math.floor(Math.random()*die)+1}`;};
+ const rollAI=(foe)=>{const actions=String(foe.actions||'').split('\n').map(x=>x.trim()).filter(Boolean);const n=Math.floor(Math.random()*(actions.length||6));foe.result=actions.length?`${n+1}: ${actions[n]}`:`D6: ${n+1} — consult enemy table`;};
  const spent=ref([]), snapshots=ref({});
  const weapon={name:'Weapon Strike',way:'Blade',type:'combat',aether:3,range:'Weapon range',effect:'Resolve using your equipped weapon. Cost provisional until equipment integration.'};
  const liveCard=(slot)=>combatDeck.value[slot]==='__weapon__'?weapon:cards.find(c=>c.id===combatDeck.value[slot])||weapon;
@@ -94,7 +113,7 @@ export default defineComponent({
  const resolvePrime=(success)=>{if(pending.value===null)return;const slot=pending.value,id=combatDeck.value[slot];if(success){combatDeck.value=combatDeck.value.map(x=>x===id?'__weapon__':x);combatLog.value='Prime succeeded: all copies replaced by Weapon Strike.';}else{combatDeck.value[slot]=null;combatLog.value='Prime failed: one copy removed for this combat.';}pending.value=null;};
  const nextRound=()=>{if(pending.value!==null)return;hand.value=hand.value.filter(slot=>!spent.value.includes(slot));spent.value=[];snapshots.value={};round.value+=1;aether.value=10;draw();combatLog.value='Aether restored; hand replenished.';};
  watch(key,endCombat);
- return {slotStyle,randomLoadout,selected,known,deck,search,message,ways,label,lookup,prune,count,add,remove,toggleKnown,disableWay,available,art,active,round,aether,hand,spent,pending,combatLog,combatCard,startCombat,endCombat,discard,play,resolvePrime,nextRound};
+ return {hero,foes,foeName,foeHP,diceResult,adjustHP,setHeroHP,addFoe,rollDie,rollAI,slotStyle,randomLoadout,selected,known,deck,search,message,ways,label,lookup,prune,count,add,remove,toggleKnown,disableWay,available,art,active,round,aether,hand,spent,pending,combatLog,combatCard,startCombat,endCombat,discard,play,resolvePrime,nextRound};
  }
 });
 </script>
