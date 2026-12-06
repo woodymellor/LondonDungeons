@@ -1,7 +1,7 @@
 {
   "source": "Riftbreakers 2e, pp. 16–51",
   "rangeSystem": "Original abstract zones; utility ranges in metres or as specified",
-  "status": "180 indexed abilities; 105 effect summaries completed across Arcane, Arrow, Bastion, Blade, Death, Devastation and Elemental",
+  "status": "180 indexed abilities; 135 effect summaries completed across nine Ways; Ritual, Shadow and Time pending",
   "cards": [
     {
       "id": "arcane-arcane-blast",
@@ -1275,7 +1275,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 37
+      "sourcePage": 37,
+      "effect": "Until combat ends, deal 1 Psychic to all opponents in range at the start of your turn; opponents suffer −10 Combat Skill."
     },
     {
       "id": "might-break-defense",
@@ -1286,7 +1287,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 37
+      "sourcePage": 37,
+      "effect": "Free melee Weapon Strike; on hit deal normal damage and remove target's Parry for D4 rounds."
     },
     {
       "id": "might-clear-the-battlefield",
@@ -1297,7 +1299,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 37
+      "sourcePage": 37,
+      "effect": "Free melee Weapon Strikes against all opponents in range; deal weapon damage and apply Prone and Stunned (1)."
     },
     {
       "id": "might-cleave",
@@ -1308,7 +1311,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": "Agility",
-      "sourcePage": 38
+      "sourcePage": 38,
+      "effect": "Deal weapon damage to up to two targets in range without a combat check."
     },
     {
       "id": "might-desperate-attack",
@@ -1319,7 +1323,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 38
+      "sourcePage": 38,
+      "effect": "Free melee Weapon Strike for double damage on hit; cannot Parry or make Agility checks until next turn."
     },
     {
       "id": "might-dominate",
@@ -1330,7 +1335,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 38
+      "sourcePage": 38,
+      "effect": "Free melee Weapon Strike; on hit deal normal damage and restrict target to basic attacks until the end of your next turn."
     },
     {
       "id": "might-ironstorm",
@@ -1341,7 +1347,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 38
+      "sourcePage": 38,
+      "effect": "Free melee Weapon Strike; after each hit attack again with a cumulative −20 skill penalty until an attack fails."
     },
     {
       "id": "might-leap",
@@ -1352,7 +1359,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 38
+      "sourcePage": 38,
+      "effect": "Disengage automatically; optionally land on another character, who must pass Endurance or take 2D6 Bludgeoning."
     },
     {
       "id": "might-penetrating-strike",
@@ -1363,7 +1371,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 38
+      "sourcePage": 38,
+      "effect": "Free melee Weapon Strike ignoring D4 Protection."
     },
     {
       "id": "might-precision-strike",
@@ -1374,7 +1383,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 38
+      "sourcePage": 38,
+      "effect": "Free melee Weapon Strike at half damage; target cannot defend."
     },
     {
       "id": "might-rebound",
@@ -1385,7 +1395,8 @@
       "range": "Self",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 39
+      "sourcePage": 39,
+      "effect": "Only usable at 50% HP or less. Recover 1 HP at start of each turn until full or combat ends."
     },
     {
       "id": "might-two-handed-weapon-master",
@@ -1396,7 +1407,8 @@
       "range": "Self",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 39
+      "sourcePage": 39,
+      "effect": "Deal extra D4 damage while wielding a two-handed weapon until combat ends."
     },
     {
       "id": "might-unbound-fury",
@@ -1407,7 +1419,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": "Endurance",
-      "sourcePage": 39
+      "sourcePage": 39,
+      "effect": "All targets in affected area become Stunned for D4 rounds."
     },
     {
       "id": "might-unyielding",
@@ -1418,7 +1431,8 @@
       "range": "Self",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 39
+      "sourcePage": 39,
+      "effect": "Gain 3D4+1 temporary HP until combat ends."
     },
     {
       "id": "might-summon-two-handed-weapon",
@@ -1430,7 +1444,8 @@
       "action": null,
       "defense": null,
       "sourcePage": 39,
-      "otherCost": "Requires spending 100⟑"
+      "otherCost": "Requires spending 100⟑",
+      "effect": "Spend 100 currency to conjure a two-handed weapon dealing 3D6 Arcane. Only you can wield it; subsequently summon or dismiss at will."
     },
     {
       "id": "restoration-bless",
@@ -1441,7 +1456,8 @@
       "range": "0-2",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 40
+      "sourcePage": 40,
+      "effect": "Target gains +20 Endurance and +10 Agility for D4+2 rounds."
     },
     {
       "id": "restoration-castigate",
@@ -1452,7 +1468,8 @@
       "range": "0-2",
       "action": "Standard Action",
       "defense": "Tenacity",
-      "sourcePage": 40
+      "sourcePage": 40,
+      "effect": "Deal D6 Radiant to one target."
     },
     {
       "id": "restoration-cleanse-body",
@@ -1463,7 +1480,8 @@
       "range": "0-2",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 40
+      "sourcePage": 40,
+      "effect": "Remove one condition from target."
     },
     {
       "id": "restoration-consecrate-ground",
@@ -1474,7 +1492,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 41
+      "sourcePage": 41,
+      "effect": "At start of your turn, opponents in your zone take 1 Radiant and allies recover 1 HP; lasts until combat ends."
     },
     {
       "id": "restoration-divine-shield",
@@ -1485,7 +1504,8 @@
       "range": "0-2",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 41
+      "sourcePage": 41,
+      "effect": "Target gains +3 Protection until your next turn."
     },
     {
       "id": "restoration-fountain-of-life",
@@ -1496,7 +1516,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 41
+      "sourcePage": 41,
+      "effect": "Create a fountain until combat ends. Allies in its zone can spend 6 Aether to recover D6 HP."
     },
     {
       "id": "restoration-healing-light",
@@ -1507,7 +1528,8 @@
       "range": "0-2",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 41
+      "sourcePage": 41,
+      "effect": "Restore 2D6 HP to target."
     },
     {
       "id": "restoration-holy-chains",
@@ -1518,7 +1540,8 @@
       "range": "0-2",
       "action": "Standard Action",
       "defense": "Athletics (Demanding)",
-      "sourcePage": 41
+      "sourcePage": 41,
+      "effect": "Target becomes Restrained and takes D6 Radiant each round while Restrained."
     },
     {
       "id": "restoration-holy-weapon",
@@ -1529,7 +1552,8 @@
       "range": "Self",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 41
+      "sourcePage": 41,
+      "effect": "Conjure a weapon dealing D8 Radiant until combat ends; all Weapon Strikes in your loadout use it."
     },
     {
       "id": "restoration-inspire",
@@ -1540,7 +1564,8 @@
       "range": "0-2",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 41
+      "sourcePage": 41,
+      "effect": "All allies in range gain +20 weapon skills until your next turn."
     },
     {
       "id": "restoration-life-bolt",
@@ -1551,7 +1576,8 @@
       "range": "0-2",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 42
+      "sourcePage": 42,
+      "effect": "Restore D6 HP to target; against undead deal Radiant damage instead, resisted with Tenacity."
     },
     {
       "id": "restoration-pacify",
@@ -1562,7 +1588,8 @@
       "range": "0-2",
       "action": "Standard Action",
       "defense": "Tenacity",
-      "sourcePage": 42
+      "sourcePage": 42,
+      "effect": "Target becomes Dazed for D4 rounds."
     },
     {
       "id": "restoration-reverse-punishment",
@@ -1573,7 +1600,8 @@
       "range": "0-2",
       "action": "Reaction",
       "defense": null,
-      "sourcePage": 42
+      "sourcePage": 42,
+      "effect": "When target would receive a condition, restore 1 HP instead."
     },
     {
       "id": "restoration-shelter",
@@ -1584,7 +1612,8 @@
       "range": "0-2",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 42
+      "sourcePage": 42,
+      "effect": "Target is immune to all damage until your next turn."
     },
     {
       "id": "restoration-summon-holy-warrior",
@@ -1596,7 +1625,8 @@
       "action": null,
       "defense": null,
       "sourcePage": 42,
-      "otherCost": "Requires spending 100⟑"
+      "otherCost": "Requires spending 100⟑",
+      "effect": "Spend 100 currency to bind one Holy Warrior. Independent combatant with its own initiative; obeys telepathic commands. Returns to astral at 0 HP; summon, absorb or release outside combat only. See p. 258."
     },
     {
       "id": "ritual-alter-nature",
