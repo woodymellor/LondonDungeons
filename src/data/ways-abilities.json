@@ -1,7 +1,7 @@
 {
   "source": "Riftbreakers 2e, pp. 16–51",
   "rangeSystem": "Original abstract zones; utility ranges in metres or as specified",
-  "status": "180 indexed abilities; Arcane, Arrow, Bastion, Blade and Death effects reviewed; remaining effects pending",
+  "status": "180 indexed abilities; 105 effect summaries completed across Arcane, Arrow, Bastion, Blade, Death, Devastation and Elemental",
   "cards": [
     {
       "id": "arcane-arcane-blast",
@@ -914,7 +914,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 31
+      "sourcePage": 31,
+      "effect": "Free melee Weapon Strike; on hit deal 3D6 Bludgeoning and apply Stunned (2)."
     },
     {
       "id": "devastation-brutal",
@@ -925,7 +926,8 @@
       "range": "Self",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 31
+      "sourcePage": 31,
+      "effect": "Ignore 1 additional Protection when dealing Bludgeoning until combat ends."
     },
     {
       "id": "devastation-brute-force",
@@ -936,7 +938,8 @@
       "range": "Self",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 31
+      "sourcePage": 31,
+      "effect": "Convert all your damage to Bludgeoning until combat ends."
     },
     {
       "id": "devastation-challenging-shout",
@@ -947,7 +950,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": "Tenacity",
-      "sourcePage": 32
+      "sourcePage": 32,
+      "effect": "All nearby targets suffer −20 to attacks excluding you for D4+1 rounds; does not stack."
     },
     {
       "id": "devastation-enrage",
@@ -958,7 +962,8 @@
       "range": "Self",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 32
+      "sourcePage": 32,
+      "effect": "Add 2 Bludgeoning whenever you deal damage until combat ends."
     },
     {
       "id": "devastation-momentum",
@@ -969,7 +974,8 @@
       "range": "Self",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 32
+      "sourcePage": 32,
+      "effect": "Carry unspent Aether into your next turn."
     },
     {
       "id": "devastation-overpower",
@@ -980,7 +986,8 @@
       "range": "Self",
       "action": "Standard Action",
       "defense": "Endurance",
-      "sourcePage": 32
+      "sourcePage": 32,
+      "effect": "Target becomes Vulnerable to Bludgeoning for D4+1 rounds."
     },
     {
       "id": "devastation-rallying-cry",
@@ -991,7 +998,8 @@
       "range": "0-1",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 32
+      "sourcePage": 32,
+      "effect": "All friendly creatures in range gain D6 temporary HP and D4 temporary Aether."
     },
     {
       "id": "devastation-savage-swing",
@@ -1002,7 +1010,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 32
+      "sourcePage": 32,
+      "effect": "Free melee Weapon Strike ignoring Parry; deal weapon damage to all targets in range. Each must pass Agility or become Prone."
     },
     {
       "id": "devastation-seismic-strike",
@@ -1013,7 +1022,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 32
+      "sourcePage": 32,
+      "effect": "All targets in range become Prone and Stunned (1)."
     },
     {
       "id": "devastation-tempered-body",
@@ -1024,7 +1034,8 @@
       "range": "Self",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 32
+      "sourcePage": 32,
+      "effect": "Gain D10 temporary HP."
     },
     {
       "id": "devastation-unstoppable",
@@ -1035,7 +1046,8 @@
       "range": "Self",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 33
+      "sourcePage": 33,
+      "effect": "Remove one Condition from yourself."
     },
     {
       "id": "devastation-violent-upheaval",
@@ -1046,7 +1058,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 33
+      "sourcePage": 33,
+      "effect": "Free melee Weapon Strike ignoring Parry; deal weapon damage to all targets in range. Hitting at least two refunds half the Aether cost."
     },
     {
       "id": "devastation-whirlwind",
@@ -1057,7 +1070,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": "Agility",
-      "sourcePage": 33
+      "sourcePage": 33,
+      "effect": "Deal 2D10 Bludgeoning to all targets in range."
     },
     {
       "id": "devastation-summon-wrecking-ball",
@@ -1069,7 +1083,8 @@
       "action": null,
       "defense": null,
       "sourcePage": 33,
-      "otherCost": "Requires spending 100⟑"
+      "otherCost": "Requires spending 100⟑",
+      "effect": "Spend 100 currency to conjure a two-handed weapon dealing 3D8 Bludgeoning. Only you can wield it; subsequently summon or dismiss at will."
     },
     {
       "id": "elemental-cyclone",
@@ -1080,7 +1095,8 @@
       "range": "0-2",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 34
+      "sourcePage": 34,
+      "effect": "Affected targets in range become Restrained for D4+1 rounds."
     },
     {
       "id": "elemental-elemental-affinity",
@@ -1091,7 +1107,8 @@
       "range": "Self",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 34
+      "sourcePage": 34,
+      "effect": "Gain Resistance to chosen Force, Fire, Cold or Lightning damage until combat ends."
     },
     {
       "id": "elemental-elemental-weakness",
@@ -1102,7 +1119,8 @@
       "range": "0-3",
       "action": "Standard Action",
       "defense": "Tenacity",
-      "sourcePage": 34
+      "sourcePage": 34,
+      "effect": "Target becomes Vulnerable to chosen Force, Fire, Cold or Lightning damage until combat ends."
     },
     {
       "id": "elemental-flame-burst",
@@ -1113,7 +1131,8 @@
       "range": "0-2",
       "action": "Standard Action",
       "defense": "Agility",
-      "sourcePage": 35
+      "sourcePage": 35,
+      "effect": "Deal D8 Fire to one target."
     },
     {
       "id": "elemental-fireball",
@@ -1124,7 +1143,8 @@
       "range": "1-3",
       "action": "Standard Action",
       "defense": "Agility",
-      "sourcePage": 35
+      "sourcePage": 35,
+      "effect": "Deal 2D8 Fire to targets in range."
     },
     {
       "id": "elemental-fire-shroud",
@@ -1135,7 +1155,8 @@
       "range": "Self",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 35
+      "sourcePage": 35,
+      "effect": "Enemies Engaged with you take 1 Fire per round."
     },
     {
       "id": "elemental-frost-blast",
@@ -1146,7 +1167,8 @@
       "range": "0-2",
       "action": "Standard Action",
       "defense": "Agility",
-      "sourcePage": 35
+      "sourcePage": 35,
+      "effect": "Deal D6 Cold to one target; apply Freezing for D4 rounds."
     },
     {
       "id": "elemental-icestorm",
@@ -1157,7 +1179,8 @@
       "range": "2-3",
       "action": "Standard Action",
       "defense": "Agility",
-      "sourcePage": 35
+      "sourcePage": 35,
+      "effect": "Deal 2D6 Cold to targets in range. Until combat ends, enemies in affected zone must pass Agility at turn start or become Prone."
     },
     {
       "id": "elemental-ice-flame",
@@ -1168,7 +1191,8 @@
       "range": "0-3",
       "action": "Standard Action",
       "defense": "Tenacity",
-      "sourcePage": 35
+      "sourcePage": 35,
+      "effect": "Target takes 2 Fire per round and is Freezing for D4 rounds. Cannot stack on same target."
     },
     {
       "id": "elemental-obsidian-armor",
@@ -1179,7 +1203,8 @@
       "range": "Self",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 35
+      "sourcePage": 35,
+      "effect": "Gain D4 Protection until combat ends; does not stack with similar abilities or armour heavier than Heavy Clothing."
     },
     {
       "id": "elemental-shockwave",
@@ -1190,7 +1215,8 @@
       "range": "0-1",
       "action": "Standard Action",
       "defense": "Agility",
-      "sourcePage": 35
+      "sourcePage": 35,
+      "effect": "Deal D6 Lightning to targets in range."
     },
     {
       "id": "elemental-storm-strike",
@@ -1201,7 +1227,8 @@
       "range": "1-3",
       "action": "Standard Action",
       "defense": "Agility",
-      "sourcePage": 36
+      "sourcePage": 36,
+      "effect": "Deal D10+2 damage to three targets in range. Damage type unspecified in source mechanics."
     },
     {
       "id": "elemental-summon-elemental",
@@ -1212,7 +1239,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 36
+      "sourcePage": 36,
+      "effect": "Summon a Fire, Earth, Lightning or Maelstrom Elemental until combat ends. Acts independently, obeys telepathic commands; use Bestiary stats."
     },
     {
       "id": "elemental-summon-fog",
@@ -1223,7 +1251,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 36
+      "sourcePage": 36,
+      "effect": "Until combat ends, incoming ranged attacks in your zone suffer −10; you and allies are unaffected."
     },
     {
       "id": "elemental-create-wall",
@@ -1234,7 +1263,8 @@
       "range": null,
       "action": null,
       "defense": null,
-      "sourcePage": 36
+      "sourcePage": 36,
+      "effect": "Create a wall 2 m high and 1 m thick with 10 HP."
     },
     {
       "id": "might-battlefield-presence",
