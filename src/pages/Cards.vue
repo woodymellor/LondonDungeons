@@ -3,7 +3,7 @@
     <div class="text-h5 q-mb-sm">Ability Cards</div>
     <div class="row q-col-gutter-sm q-mb-md">
       <q-input class="col-12" outlined dense v-model="search" label="Search abilities" clearable />
-      <q-select class="col-6" outlined dense v-model="way" :options="ways" label="Way" />
+      <q-select class="col-6" outlined dense v-model="way" :options="ways" :option-label="wayLabel" :display-value="wayLabel(way)" label="Way" />
       <q-select class="col-6" outlined dense v-model="type" :options="types" label="Type" />
     </div>
     <div class="text-caption q-mb-sm">{{ filtered.length }} abilities · Original zone ranges</div>
@@ -11,8 +11,8 @@
       <q-card v-for="card in filtered" :key="card.id" bordered flat class="ability-card" :style="{ '--accent': palette[card.way] || '#b9a477' }">
         <q-card-section class="card-heading">
           <div v-if="card.aether !== null" class="aether-orb">{{ card.aether }}</div>
-          <div class="way-symbol"><q-icon :name="symbols[card.way] || 'auto_awesome'" size="54px" /></div>
-          <div class="text-caption">Way of {{ card.way }} · {{ card.type }}</div>
+          <div class="way-symbol"><svg v-if="customIcons[card.way]" viewBox="0 0 24 24" width="54" height="54" fill="currentColor" v-html="customIcons[card.way]" aria-hidden="true" /><q-icon v-else :name="symbols[card.way] || 'auto_awesome'" size="54px" /></div>
+          <div class="text-caption">{{ wayLabel(card.way) }} · {{ card.type }}</div>
           <div class="card-name">{{ card.name }}</div>
         </q-card-section>
         <q-card-section class="card-rules">
@@ -51,8 +51,10 @@ interface Ability {
 
 export default defineComponent({
   setup() {
-    const palette: Record<string, string> = { Arcane: '#a78bfa', Arrow: '#86b879', Bastion: '#a8b7c7', Blade: '#e0b47a', Death: '#a3b65d', Devastation: '#e27965', Elemental: '#65c8dd', Might: '#c99b64', Restoration: '#f0d98c', Ritual: '#ce94d6', Shadow: '#9b92b9', Time: '#73bfb5' };
+    const palette: Record<string, string> = { Arcane: '#a78bfa', Arrow: '#86b879', Bastion: '#a8b7c7', Blade: '#e0b47a', Death: '#a3b65d', Devastation: '#65c8dd', Elemental: '#e27965', Might: '#c99b64', Restoration: '#f0d98c', Ritual: '#ce94d6', Shadow: '#9b92b9', Time: '#73bfb5' };
     const symbols: Record<string, string> = { Arcane: 'auto_awesome', Arrow: 'gps_fixed', Bastion: 'shield', Blade: 'colorize', Death: 'dark_mode', Devastation: 'local_fire_department', Elemental: 'bolt', Might: 'fitness_center', Restoration: 'favorite', Ritual: 'flare', Shadow: 'visibility_off', Time: 'hourglass_top' };
+    const customIcons: Record<string, string> = {"Death":"<path d=\"M12 2C6 2 3 6 3 11c0 4 2 6 5 7v4h8v-4c3-1 5-3 5-7 0-5-3-9-9-9Z\"/><circle cx=\"8\" cy=\"11\" r=\"2\" fill=\"#252a38\"/><circle cx=\"16\" cy=\"11\" r=\"2\" fill=\"#252a38\"/><path d=\"m12 13-1.5 3h3Z M10 19v3m4-3v3\" stroke=\"#252a38\" stroke-width=\"1.2\"/>","Arrow":"<path d=\"m3 21 15-15-5-1 10-4-4 10-1-4L4 22Z\"/><path d=\"m3 15 6-1-1 6-5 3 1-5Z\"/>","Blade":"<path d=\"m7 15 12-13 3 0 0 3L10 18Z\"/><path d=\"m4 13 7 7-2 2-7-7Z M5 18l-4 4 2 2 4-4Z\"/>","Devastation":"<path d=\"m12 1 2 7 6-5-2 7 6 2-7 3 4 7-8-4-3 6-2-7-7 3 4-7-5-4 8 1Z\"/>","Elemental":"<path d=\"M13 1c2 7-3 8 1 12 2-2 3-4 3-6 8 9 4 16-5 16C2 23 0 13 7 7c-1 5 1 6 2 7-1-6 4-8 4-13Z\"/><path d=\"M12 15c-5 5-2 7 0 7s5-2 0-7Z\" fill=\"#252a38\"/>","Might":"<path d=\"M5 11V6a2 2 0 0 1 4 0V4a2 2 0 0 1 4 0v1a2 2 0 0 1 4 0v2a2 2 0 0 1 4 0v7c0 4-3 5-4 8H8v-4L3 13a2 2 0 0 1 2-3l5 3\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M9 6v5m4-6v6m4-4v4\" stroke=\"#252a38\" stroke-width=\"1.2\"/>","Ritual":"<circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"m12 2 6 18L2.5 9h19L6 20Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/>","Shadow":"<path d=\"M12 1C7 4 3 8 3 14l-2 7 11 2 11-2-2-7C21 8 17 4 12 1Z\"/><path d=\"M12 5 6 12l2 6 4 3 4-3 2-6Z\" fill=\"#252a38\"/><path d=\"m7 12 4 1-3 1m9-2-4 1 3 1\" stroke=\"currentColor\" stroke-width=\"1.2\" fill=\"none\"/>"};
+    const wayLabel = (key: string) => key === 'All' ? 'All' : 'Way of ' + (key === 'Elemental' ? 'the Elements' : ['Arrow', 'Blade', 'Shadow'].includes(key) ? 'the ' + key : key);
     const cards: Ability[] = library.cards;
     const search = ref<string | null>('');
     const way = ref('All');
@@ -62,9 +64,9 @@ export default defineComponent({
     const filtered = computed(() => cards.filter(card =>
       (way.value === 'All' || card.way === way.value) &&
       (type.value === 'All' || card.type === type.value) &&
-      [card.name, card.way, card.effect || ''].join(' ').toLowerCase().includes((search.value || '').toLowerCase())
+      [card.name, wayLabel(card.way), card.way, card.effect || ''].join(' ').toLowerCase().includes((search.value || '').toLowerCase())
     ));
-    return { search, way, type, ways, types, filtered, palette, symbols };
+    return { search, way, type, ways, types, filtered, palette, symbols, customIcons, wayLabel };
   },
 });
 </script>
