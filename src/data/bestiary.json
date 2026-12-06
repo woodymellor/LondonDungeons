@@ -1,0 +1,2728 @@
+{
+  "source": "Riftbreakers 2e pp.221–311",
+  "monsters": [
+    {
+      "name": "Ancient Ent",
+      "page": 221,
+      "hp": 20,
+      "actionsPerTurn": "1♟",
+      "agility": "10",
+      "athletics": "80",
+      "combatSkill": "80",
+      "endurance": "80",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "10",
+      "perception": "30",
+      "protection": "D8",
+      "tenacity": "50",
+      "type": "Plant",
+      "actions": [
+        "Sweeping Blow",
+        "Strangling Roots",
+        "Regrowth",
+        "Crush"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Ancient Golem",
+      "page": 222,
+      "hp": 20,
+      "actionsPerTurn": "1♟",
+      "agility": "10",
+      "athletics": "80",
+      "combatSkill": "60",
+      "endurance": "80",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "–",
+      "perception": "50",
+      "protection": "D8",
+      "tenacity": "30",
+      "type": "Construct",
+      "actions": [
+        "Thunderous Slam",
+        "Stone Fist",
+        "Stone Shield",
+        "Meteor Strike"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Arctic Abomination",
+      "page": 223,
+      "hp": 12,
+      "actionsPerTurn": "1♟",
+      "agility": "30",
+      "athletics": "40",
+      "combatSkill": "70",
+      "endurance": "40",
+      "evasion": "10",
+      "healthScaling": true,
+      "move": "Construct,",
+      "type": "",
+      "actions": [
+        "Frostbite",
+        "Body Slam",
+        "Freeze",
+        "Rampage"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Ashen Behemoth",
+      "page": 224,
+      "hp": 18,
+      "actionsPerTurn": "1♟",
+      "agility": "10",
+      "athletics": "80",
+      "combatSkill": "70",
+      "endurance": "80",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "–",
+      "perception": "50",
+      "protection": "D8",
+      "tenacity": "60",
+      "type": "Elemental",
+      "actions": [
+        "Molten Spit",
+        "Brutal Slam",
+        "Volcanic Eruption",
+        "Magma Burst"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Astral Companion",
+      "page": 225,
+      "hp": 10,
+      "actionsPerTurn": "1",
+      "agility": "40",
+      "athletics": "40",
+      "combatSkill": "70",
+      "endurance": "40",
+      "evasion": "20",
+      "healthScaling": false,
+      "move": "1",
+      "number": "1♟",
+      "parry": "–",
+      "perception": "50",
+      "protection": "D4",
+      "tenacity": "80",
+      "type": "Astral",
+      "actions": [
+        "Arcane Blast",
+        "Phase Shift",
+        "Energy Surge",
+        "Disruption Field"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Avalanche Beast",
+      "page": 226,
+      "hp": 18,
+      "actionsPerTurn": "1♟",
+      "agility": "30",
+      "athletics": "50",
+      "combatSkill": "60",
+      "endurance": "60",
+      "evasion": "10",
+      "healthScaling": true,
+      "move": "2",
+      "number": "1",
+      "parry": "10",
+      "perception": "50",
+      "protection": "D6",
+      "tenacity": "60",
+      "type": "Beast,",
+      "actions": [
+        "Snow Blast",
+        "Avalanche Strike",
+        "Blizzard Breath",
+        "Claw Strike"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Bandits",
+      "page": 227,
+      "hp": 8,
+      "actionsPerTurn": "1",
+      "agility": "60",
+      "athletics": "40",
+      "combatSkill": "50",
+      "endurance": "40",
+      "evasion": "15",
+      "healthScaling": false,
+      "move": "1",
+      "number": "3♟",
+      "parry": "15",
+      "perception": "50",
+      "protection": "D6",
+      "tenacity": "60",
+      "type": "Humanoid",
+      "actions": [
+        "Sneak Attack",
+        "Ranged Assault",
+        "Empty Pockets",
+        "Dirty Trick"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Beastmen",
+      "page": 228,
+      "hp": 8,
+      "actionsPerTurn": "1",
+      "agility": "60",
+      "athletics": "60",
+      "combatSkill": "50",
+      "endurance": "40",
+      "evasion": "10",
+      "healthScaling": false,
+      "move": "1",
+      "number": "3♟",
+      "parry": "15",
+      "perception": "50",
+      "protection": "D4+1",
+      "tenacity": "30",
+      "type": "Humanoid",
+      "actions": [
+        "Savage Swipe",
+        "Throwing Spear",
+        "Pack Tactics",
+        "Feral Fury"
+      ],
+      "rolls": [
+        "1-2",
+        "2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Blaze Drake",
+      "page": 229,
+      "hp": 20,
+      "actionsPerTurn": "1♟",
+      "agility": "70",
+      "athletics": "50",
+      "combatSkill": "70",
+      "endurance": "60",
+      "evasion": "20",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "10",
+      "perception": "50",
+      "protection": "D8",
+      "tenacity": "40",
+      "type": "Beast,",
+      "actions": [
+        "Fiery Bite",
+        "Scorching Breath",
+        "Wing Buffet",
+        "Dive Bomb"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Blighted Bats",
+      "page": 230,
+      "hp": 6,
+      "actionsPerTurn": "1",
+      "agility": "60",
+      "athletics": "10",
+      "combatSkill": "40",
+      "endurance": "20",
+      "evasion": "20",
+      "healthScaling": false,
+      "move": "Beast,",
+      "type": "",
+      "actions": [
+        "Venomous Fangs",
+        "Blighted Scratch",
+        "Viral Burst",
+        "Evasion"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Bog Snake",
+      "page": 231,
+      "hp": 18,
+      "actionsPerTurn": "1♟",
+      "agility": "40",
+      "athletics": "30",
+      "combatSkill": "70",
+      "endurance": "60",
+      "evasion": "10",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "–",
+      "perception": "70",
+      "protection": "D6",
+      "tenacity": "30",
+      "type": "Beast",
+      "actions": [
+        "Ambush Strike",
+        "Constricting Coil",
+        "Venomous Fang",
+        "Camouflage"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Cactus Demon",
+      "page": 232,
+      "hp": 12,
+      "actionsPerTurn": "1♟",
+      "agility": "10",
+      "athletics": "20",
+      "combatSkill": "60",
+      "endurance": "80",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "20",
+      "perception": "50",
+      "protection": "D8",
+      "tenacity": "40",
+      "type": "Plant,",
+      "actions": [
+        "Needle Volley",
+        "Ensnaring Tendrils",
+        "Poisonous Thorns",
+        "Root Bind"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Cave Troll",
+      "page": 233,
+      "hp": 18,
+      "actionsPerTurn": "1♟",
+      "agility": "10",
+      "athletics": "80",
+      "combatSkill": "60",
+      "endurance": "80",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "20",
+      "perception": "30",
+      "protection": "D8",
+      "tenacity": "30",
+      "type": "Humanoid",
+      "actions": [
+        "Smash",
+        "Regeneration",
+        "Frightening Presence",
+        "Club Sweep"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Chilling Chimera",
+      "page": 234,
+      "hp": 12,
+      "actionsPerTurn": "1♟",
+      "agility": "50",
+      "athletics": "40",
+      "combatSkill": "60",
+      "endurance": "40",
+      "evasion": "10",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "10",
+      "perception": "60",
+      "protection": "D6",
+      "tenacity": "30",
+      "type": "Beast",
+      "actions": [
+        "Razor Claws",
+        "Pounce",
+        "Frost Breath",
+        "Ophidian Bite"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Cinder Horrors",
+      "page": 235,
+      "hp": 10,
+      "actionsPerTurn": "1",
+      "agility": "60",
+      "athletics": "40",
+      "combatSkill": "40",
+      "endurance": "60",
+      "evasion": "–",
+      "healthScaling": false,
+      "move": "Undead,",
+      "type": "",
+      "actions": [
+        "Fireball",
+        "Flame Strike",
+        "Bone Shield",
+        "Fiery Aura"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Clockwork Automaton",
+      "page": 236,
+      "hp": 12,
+      "actionsPerTurn": "1♟",
+      "agility": "50",
+      "athletics": "60",
+      "combatSkill": "60",
+      "endurance": "80",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "10",
+      "perception": "50",
+      "protection": "D8",
+      "tenacity": "30",
+      "type": "Construct",
+      "actions": [
+        "Energy Bolt",
+        "Rapid Movement",
+        "Electrification",
+        "Shield Matrix"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Cloud Drake",
+      "page": 237,
+      "hp": 16,
+      "actionsPerTurn": "1♟",
+      "agility": "60",
+      "athletics": "30",
+      "combatSkill": "70",
+      "endurance": "50",
+      "evasion": "20",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "–",
+      "perception": "50",
+      "protection": "D6",
+      "tenacity": "60",
+      "type": "Beast",
+      "actions": [
+        "Lightning Breath",
+        "Wind Gust",
+        "Hurricane",
+        "Storm Shield"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Coral Kraken",
+      "page": 238,
+      "hp": 18,
+      "actionsPerTurn": "1♟",
+      "agility": "30",
+      "athletics": "80",
+      "combatSkill": "70",
+      "endurance": "50",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "20",
+      "perception": "50",
+      "protection": "D6",
+      "tenacity": "30",
+      "type": "Beast",
+      "actions": [
+        "Coral Tentacle",
+        "Seafoam Spray",
+        "Corrosive Clutch",
+        "Coral Barrier"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Crystal Construct",
+      "page": 239,
+      "hp": 25,
+      "actionsPerTurn": "1♟",
+      "agility": "10",
+      "athletics": "80",
+      "combatSkill": "50",
+      "endurance": "80",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "–",
+      "perception": "50",
+      "protection": "D6+2",
+      "tenacity": "40",
+      "type": "Construct",
+      "actions": [
+        "Crystal Shard",
+        "Crystal Spike",
+        "Reflective Shield",
+        "Crystalize"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Crystal Crawlers",
+      "page": 240,
+      "hp": 8,
+      "actionsPerTurn": "1",
+      "agility": "80",
+      "athletics": "10",
+      "combatSkill": "40",
+      "endurance": "20",
+      "evasion": "20",
+      "healthScaling": false,
+      "move": "Beast,",
+      "type": "",
+      "actions": [
+        "Crystal Spines",
+        "Crystalline Leap",
+        "Crystal Shell",
+        "Crystalline Lash"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Crystal Harpies",
+      "page": 241,
+      "hp": 12,
+      "actionsPerTurn": "1",
+      "agility": "80",
+      "athletics": "30",
+      "combatSkill": "50",
+      "endurance": "30",
+      "evasion": "20",
+      "healthScaling": false,
+      "move": "1",
+      "number": "2♟",
+      "parry": "–",
+      "perception": "60",
+      "protection": "–",
+      "tenacity": "60",
+      "type": "Humanoid",
+      "actions": [
+        "Crystal Slash",
+        "Crystal Barrage",
+        "Deafening Shriek",
+        "Crystalize"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Cursed Archers",
+      "page": 242,
+      "hp": 10,
+      "actionsPerTurn": "1",
+      "agility": "60",
+      "athletics": "30",
+      "combatSkill": "50",
+      "endurance": "30",
+      "evasion": "–",
+      "healthScaling": false,
+      "move": "1",
+      "number": "2♟",
+      "parry": "–",
+      "perception": "60",
+      "protection": "D4",
+      "tenacity": "50",
+      "type": "Undead",
+      "actions": [
+        "Shadow Arrow",
+        "Volley",
+        "Marked for Death",
+        "Curse of Weakness"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Cutpurse",
+      "page": 243,
+      "hp": 12,
+      "actionsPerTurn": "1♟",
+      "agility": "60",
+      "athletics": "30",
+      "combatSkill": "50",
+      "endurance": "50",
+      "evasion": "20",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "10",
+      "perception": "60",
+      "protection": "D6",
+      "tenacity": "40",
+      "type": "Humanoid",
+      "actions": [
+        "Quick Strike",
+        "Steal Item",
+        "Dirty Tricks",
+        "Shadow Step"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Dark Dwellers",
+      "page": 244,
+      "hp": 10,
+      "actionsPerTurn": "1",
+      "agility": "70",
+      "athletics": "20",
+      "combatSkill": "40",
+      "endurance": "40",
+      "evasion": "20",
+      "healthScaling": false,
+      "move": "1",
+      "number": "3♟",
+      "parry": "–",
+      "perception": "80",
+      "protection": "D3",
+      "tenacity": "40",
+      "type": "Beast",
+      "actions": [
+        "Serrated Claws",
+        "Blinding Gloom",
+        "Paralyzing Venom",
+        "Shadow Form"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Drowned Ghouls",
+      "page": 245,
+      "hp": 8,
+      "actionsPerTurn": "1",
+      "agility": "20",
+      "athletics": "20",
+      "combatSkill": "40",
+      "endurance": "50",
+      "evasion": "–",
+      "healthScaling": false,
+      "move": "1",
+      "number": "6♟",
+      "parry": "–",
+      "perception": "20",
+      "protection": "D3",
+      "tenacity": "40",
+      "type": "Undead",
+      "actions": [
+        "Watery Grasp",
+        "Vengeful Strike",
+        "Haunting Gaze",
+        "Enshroud"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Dust Fiend",
+      "page": 246,
+      "hp": 14,
+      "actionsPerTurn": "1♟",
+      "agility": "60",
+      "athletics": "30",
+      "combatSkill": "60",
+      "endurance": "70",
+      "evasion": "20",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "–",
+      "perception": "60",
+      "protection": "D6",
+      "tenacity": "50",
+      "type": "Elemental",
+      "actions": [
+        "Dust Storm",
+        "Sandblast",
+        "Whirlwind",
+        "Sands of Time"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Dune Ravager",
+      "page": 247,
+      "hp": 18,
+      "actionsPerTurn": "1♟",
+      "agility": "40",
+      "athletics": "40",
+      "combatSkill": "60",
+      "endurance": "40",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "10",
+      "perception": "60",
+      "protection": "D4",
+      "tenacity": "50",
+      "type": "Beast",
+      "actions": [
+        "Claw Swipe",
+        "Devour",
+        "Sand Trap",
+        "Burrow"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Earth Elemental",
+      "page": 248,
+      "hp": 25,
+      "actionsPerTurn": "1♟",
+      "agility": "20",
+      "athletics": "70",
+      "combatSkill": "60",
+      "endurance": "80",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "10",
+      "perception": "60",
+      "protection": "D10",
+      "tenacity": "50",
+      "type": "Elemental",
+      "actions": [
+        "Stone Fist",
+        "Tremor",
+        "Mudslide",
+        "Earthquake"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Fire Elemental",
+      "page": 249,
+      "hp": 20,
+      "actionsPerTurn": "1♟",
+      "agility": "40",
+      "athletics": "50",
+      "combatSkill": "60",
+      "endurance": "70",
+      "evasion": "10",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "–",
+      "perception": "60",
+      "protection": "D6",
+      "tenacity": "60",
+      "type": "Elemental",
+      "actions": [
+        "Flame Breath",
+        "Blaze Form",
+        "Heat Wave",
+        "Inferno"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Flame Golem",
+      "page": 250,
+      "hp": 20,
+      "actionsPerTurn": "1♟",
+      "agility": "10",
+      "athletics": "80",
+      "combatSkill": "60",
+      "endurance": "70",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "–",
+      "perception": "30",
+      "protection": "D8",
+      "tenacity": "80",
+      "type": "Construct,",
+      "actions": [
+        "Magma Burst",
+        "Ash Form",
+        "Molten Fist",
+        "Magma Wave"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Frost Fang",
+      "page": 251,
+      "hp": 15,
+      "actionsPerTurn": "1♟",
+      "agility": "60",
+      "athletics": "50",
+      "combatSkill": "60",
+      "endurance": "50",
+      "evasion": "10",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "–",
+      "perception": "80",
+      "protection": "D4+1",
+      "tenacity": "40",
+      "type": "Beast,",
+      "actions": [
+        "Frost Breath",
+        "Ice Shroud",
+        "Terror Tactics"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Gale Spider",
+      "page": 252,
+      "hp": 12,
+      "actionsPerTurn": "1",
+      "agility": "80",
+      "athletics": "40",
+      "combatSkill": "50",
+      "endurance": "30",
+      "evasion": "20",
+      "healthScaling": false,
+      "move": "2",
+      "number": "3♟",
+      "parry": "–",
+      "perception": "20",
+      "protection": "D4",
+      "tenacity": "40",
+      "type": "Elemental",
+      "actions": [
+        "Lightning Strike",
+        "Wind Gust",
+        "Lightning Shield",
+        "Tornado Spin"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Gargoyle Sentinels",
+      "page": 253,
+      "hp": 8,
+      "actionsPerTurn": "1",
+      "agility": "20",
+      "athletics": "80",
+      "combatSkill": "50",
+      "endurance": "80",
+      "evasion": "–",
+      "healthScaling": false,
+      "move": "1",
+      "number": "3♟",
+      "parry": "–",
+      "perception": "60",
+      "protection": "D8",
+      "tenacity": "40",
+      "type": "Aberration",
+      "actions": [
+        "Stone Claws",
+        "Dive Bomb",
+        "Stone Skin",
+        "Petrifying Gaze"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Giant Spider",
+      "page": 254,
+      "hp": 15,
+      "actionsPerTurn": "1♟",
+      "agility": "60",
+      "athletics": "50",
+      "combatSkill": "60",
+      "endurance": "50",
+      "evasion": "10",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "–",
+      "perception": "80",
+      "protection": "D4+1",
+      "tenacity": "20",
+      "type": "Beast",
+      "actions": [
+        "Venomous Bite",
+        "Web Shot",
+        "Quick Skitter",
+        "Poison Cloud"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Glacial Gargoyles",
+      "page": 255,
+      "hp": 12,
+      "actionsPerTurn": "1",
+      "agility": "20",
+      "athletics": "80",
+      "combatSkill": "50",
+      "endurance": "80",
+      "evasion": "–",
+      "healthScaling": false,
+      "move": "Aberration,",
+      "type": "",
+      "actions": [
+        "Frost Barrage",
+        "Ice Touch",
+        "Frost Shield",
+        "Glacial Blast"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Grove Guardian",
+      "page": 256,
+      "hp": 22,
+      "actionsPerTurn": "1♟",
+      "agility": "30",
+      "athletics": "80",
+      "combatSkill": "60",
+      "endurance": "80",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "10",
+      "perception": "60",
+      "protection": "D8",
+      "tenacity": "60",
+      "type": "Beast,",
+      "actions": [
+        "Bear Swipe",
+        "Entangling Roots",
+        "Feral Roar",
+        "Earthquake"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Hail Hydra",
+      "page": 257,
+      "hp": 18,
+      "actionsPerTurn": "1♟",
+      "agility": "20",
+      "athletics": "60",
+      "combatSkill": "80",
+      "endurance": "40",
+      "evasion": "10",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "10",
+      "perception": "60",
+      "protection": "D6",
+      "tenacity": "50",
+      "type": "Beast,",
+      "actions": [
+        "Icy Bite",
+        "Hailstorm",
+        "Frozen Breath",
+        "Regenerate"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Holy Warrior",
+      "page": 258,
+      "hp": 14,
+      "actionsPerTurn": "1♟",
+      "agility": "40",
+      "athletics": "50",
+      "combatSkill": "60",
+      "endurance": "40",
+      "evasion": "–",
+      "healthScaling": false,
+      "move": "1",
+      "number": "1",
+      "parry": "10",
+      "perception": "50",
+      "protection": "D4",
+      "tenacity": "80",
+      "type": "Astral",
+      "actions": [
+        "Astral Smite",
+        "Warding Pulse",
+        "Judgment Brand",
+        "Wings of the Unseen God"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Ice Drake",
+      "page": 259,
+      "hp": 18,
+      "actionsPerTurn": "1♟",
+      "agility": "50",
+      "athletics": "60",
+      "combatSkill": "60",
+      "endurance": "40",
+      "evasion": "10",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "10",
+      "perception": "40",
+      "protection": "D6",
+      "tenacity": "50",
+      "type": "Beast,",
+      "actions": [
+        "Frost Breath",
+        "Claws",
+        "Frozen Aura",
+        "Ice Storm"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Inferno Giant",
+      "page": 260,
+      "hp": 20,
+      "actionsPerTurn": "1♟",
+      "agility": "10",
+      "athletics": "80",
+      "combatSkill": "60",
+      "endurance": "80",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "–",
+      "perception": "50",
+      "protection": "D6+1",
+      "tenacity": "40",
+      "type": "Construct,",
+      "actions": [
+        "Fiery Slam",
+        "Magma Punch",
+        "Volcanic Shield",
+        "Inferno Eruption"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Island Golem",
+      "page": 261,
+      "hp": 18,
+      "actionsPerTurn": "1♟",
+      "agility": "10",
+      "athletics": "80",
+      "combatSkill": "60",
+      "endurance": "80",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "–",
+      "perception": "50",
+      "protection": "D8",
+      "tenacity": "80",
+      "type": "Construct",
+      "actions": [
+        "Rock Throw",
+        "Ground Slam",
+        "Charge",
+        "Calcified Water Armor"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Jellyfish Swarm",
+      "page": 262,
+      "hp": 3,
+      "actionsPerTurn": "1",
+      "agility": "40",
+      "athletics": "10",
+      "combatSkill": "30",
+      "endurance": "10",
+      "evasion": "–",
+      "healthScaling": false,
+      "move": "1",
+      "number": "10♟",
+      "parry": "–",
+      "perception": "40",
+      "protection": "–",
+      "tenacity": "40",
+      "type": "Beast",
+      "actions": [
+        "Sting",
+        "Envelope",
+        "Electrify",
+        "Multiply"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Labyrinth Preserver",
+      "page": 263,
+      "hp": 18,
+      "actionsPerTurn": "1♟",
+      "agility": "20",
+      "athletics": "80",
+      "combatSkill": "60",
+      "endurance": "80",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "10",
+      "perception": "50",
+      "protection": "D6",
+      "tenacity": "60",
+      "type": "Construct",
+      "actions": [
+        "Slash",
+        "Burrowing Strike",
+        "Twin Blades of Order",
+        "Labyrinth Seal"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Lava Leeches",
+      "page": 264,
+      "hp": 6,
+      "actionsPerTurn": "1",
+      "agility": "10",
+      "athletics": "10",
+      "combatSkill": "30",
+      "endurance": "10",
+      "evasion": "–",
+      "healthScaling": false,
+      "move": "Beast,",
+      "type": "",
+      "actions": [
+        "Lava Strike",
+        "Heat Drain",
+        "Incandescent",
+        "Magma Burst"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Lava Lurker",
+      "page": 265,
+      "hp": 10,
+      "actionsPerTurn": "1♟",
+      "agility": "60",
+      "athletics": "30",
+      "combatSkill": "60",
+      "endurance": "30",
+      "evasion": "10",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "–",
+      "perception": "50",
+      "protection": "2",
+      "tenacity": "40",
+      "type": "Elemental",
+      "actions": [
+        "Molten Blast",
+        "Magma Eruption",
+        "Incandescent",
+        "Fiery Rampage"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Lesser Labyrinth Guardian",
+      "page": 266,
+      "hp": 12,
+      "actionsPerTurn": "1",
+      "agility": "50",
+      "athletics": "30",
+      "combatSkill": "50",
+      "endurance": "30",
+      "evasion": "5",
+      "healthScaling": false,
+      "move": "1",
+      "number": "1♟",
+      "parry": "5",
+      "perception": "50",
+      "protection": "1",
+      "tenacity": "30",
+      "type": "Construct",
+      "actions": [
+        "Serrated Strike",
+        "Ramming Shell",
+        "Skittering Flank",
+        "Chitinous Resilience"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Lightning Elemental",
+      "page": 267,
+      "hp": 18,
+      "actionsPerTurn": "1♟",
+      "agility": "80",
+      "athletics": "30",
+      "combatSkill": "70",
+      "endurance": "80",
+      "evasion": "20",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "–",
+      "perception": "50",
+      "protection": "D6",
+      "tenacity": "70",
+      "type": "Elemental",
+      "actions": [
+        "Lightning Bolt",
+        "Static Discharge",
+        "Electric Shield",
+        "Thunderstorm"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Luminous Lizards",
+      "page": 268,
+      "hp": 12,
+      "actionsPerTurn": "1",
+      "agility": "40",
+      "athletics": "30",
+      "combatSkill": "50",
+      "endurance": "40",
+      "evasion": "10",
+      "healthScaling": false,
+      "move": "Beast,",
+      "type": "",
+      "actions": [
+        "Radiant Strike",
+        "Tail Whip",
+        "Blinding Flash",
+        "Fiery Aura"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Maelstrom Elemental",
+      "page": 269,
+      "hp": 18,
+      "actionsPerTurn": "1♟",
+      "agility": "40",
+      "athletics": "60",
+      "combatSkill": "70",
+      "endurance": "50",
+      "evasion": "10",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "–",
+      "perception": "50",
+      "protection": "D6",
+      "tenacity": "80",
+      "type": "Elemental",
+      "actions": [
+        "Tidal Wave",
+        "Whirlpool",
+        "Torrential Rain",
+        "Maelstrom"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Magma Hounds",
+      "page": 270,
+      "hp": 14,
+      "actionsPerTurn": "1",
+      "agility": "50",
+      "athletics": "40",
+      "combatSkill": "50",
+      "endurance": "70",
+      "evasion": "10",
+      "healthScaling": false,
+      "move": "Beast,",
+      "type": "",
+      "actions": [
+        "Burning Bite",
+        "Molten Charge",
+        "Heat Wave",
+        "Magma Strike"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Mirage Phantom",
+      "page": 271,
+      "hp": 16,
+      "actionsPerTurn": "1♟",
+      "agility": "80",
+      "athletics": "20",
+      "combatSkill": "60",
+      "endurance": "30",
+      "evasion": "30",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "10",
+      "perception": "70",
+      "protection": "D6",
+      "tenacity": "80",
+      "type": "Undead",
+      "actions": [
+        "Phantasmal Assault",
+        "Mirage Form",
+        "Necrotic Sandstorm",
+        "Illusory Oasis"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Mirage Shifter",
+      "page": 272,
+      "hp": 16,
+      "actionsPerTurn": "1♟",
+      "agility": "40",
+      "athletics": "40",
+      "combatSkill": "50",
+      "endurance": "60",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "10",
+      "perception": "60",
+      "protection": "D6",
+      "tenacity": "60",
+      "type": "Astral",
+      "actions": [
+        "Deceptive Strike",
+        "Mirage Shift",
+        "Illusory Army",
+        "Desert Nightmare"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Mossy Horror",
+      "page": 273,
+      "hp": 18,
+      "actionsPerTurn": "1♟",
+      "agility": "40",
+      "athletics": "50",
+      "combatSkill": "60",
+      "endurance": "60",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "10",
+      "perception": "60",
+      "protection": "D6",
+      "tenacity": "60",
+      "type": "Elemental,",
+      "actions": [
+        "Vicious Vine Strike",
+        "Blend In",
+        "Poisonous Spores",
+        "Stranglehold"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Mummy Guardian",
+      "page": 274,
+      "hp": 16,
+      "actionsPerTurn": "1♟",
+      "agility": "20",
+      "athletics": "40",
+      "combatSkill": "60",
+      "endurance": "80",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "10",
+      "perception": "70",
+      "protection": "D4+1",
+      "tenacity": "60",
+      "type": "Undead",
+      "actions": [
+        "Cursed Strike",
+        "Wrap",
+        "Dust Storm",
+        "Guardian's Vengeance"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Obsidian Vulture",
+      "page": 275,
+      "hp": 12,
+      "actionsPerTurn": "1♟",
+      "agility": "80",
+      "athletics": "40",
+      "combatSkill": "60",
+      "endurance": "20",
+      "evasion": "20",
+      "healthScaling": true,
+      "move": "2",
+      "number": "1",
+      "parry": "10",
+      "perception": "70",
+      "protection": "D4+1",
+      "tenacity": "60",
+      "type": "Elemental",
+      "actions": [
+        "Razor Talons",
+        "Obsidian Storm",
+        "Shard Rain",
+        "Petrifying Stare"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Ocean Wraith",
+      "page": 276,
+      "hp": 15,
+      "actionsPerTurn": "1♟",
+      "agility": "60",
+      "athletics": "40",
+      "combatSkill": "60",
+      "endurance": "20",
+      "evasion": "20",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "10",
+      "perception": "40",
+      "protection": "D4+1",
+      "tenacity": "70",
+      "type": "Undead,",
+      "actions": [
+        "Phantom Strike",
+        "Watery Grasp",
+        "Mist Form",
+        "Tidal Wave"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Poisonous Frog",
+      "page": 277,
+      "hp": 15,
+      "actionsPerTurn": "1♟",
+      "agility": "80",
+      "athletics": "40",
+      "combatSkill": "60",
+      "endurance": "40",
+      "evasion": "20",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "10",
+      "perception": "60",
+      "protection": "D6",
+      "tenacity": "30",
+      "type": "Beast",
+      "actions": [
+        "Venomous Bite",
+        "Noxious Cloud",
+        "Agile Leap",
+        "Sticky Tongue"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Root Ravager",
+      "page": 278,
+      "hp": 20,
+      "actionsPerTurn": "1♟",
+      "agility": "30",
+      "athletics": "60",
+      "combatSkill": "60",
+      "endurance": "40",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "10",
+      "perception": "60",
+      "protection": "D6",
+      "tenacity": "40",
+      "type": "Plant,",
+      "actions": [
+        "Ground Slam",
+        "Root Grapple",
+        "Smash",
+        "Tunneling Strike"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Sand Creeper",
+      "page": 279,
+      "hp": 15,
+      "actionsPerTurn": "1♟",
+      "agility": "80",
+      "athletics": "40",
+      "combatSkill": "70",
+      "endurance": "60",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "10",
+      "perception": "80",
+      "protection": "D4",
+      "tenacity": "40",
+      "type": "Beast",
+      "actions": [
+        "Sand Whip",
+        "Burrow",
+        "Sand Blast",
+        "Quick Sand"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Sand Goliath",
+      "page": 280,
+      "hp": 25,
+      "actionsPerTurn": "1♟",
+      "agility": "30",
+      "athletics": "80",
+      "combatSkill": "60",
+      "endurance": "80",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "20",
+      "perception": "80",
+      "protection": "D8",
+      "tenacity": "40",
+      "type": "Construct,",
+      "actions": [
+        "Sandstorm",
+        "Sand Blast",
+        "Reformation",
+        "Sand Trap"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "1",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Scorching Gazer",
+      "page": 281,
+      "hp": 15,
+      "actionsPerTurn": "1♟",
+      "agility": "40",
+      "athletics": "60",
+      "combatSkill": "50",
+      "endurance": "50",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "10",
+      "perception": "60",
+      "protection": "D6",
+      "tenacity": "40",
+      "type": "Beast",
+      "actions": [
+        "Tail Swipe",
+        "Flame Breath",
+        "Fire Shield",
+        "Inferno"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Sea Serpent",
+      "page": 282,
+      "hp": 18,
+      "actionsPerTurn": "1♟",
+      "agility": "60",
+      "athletics": "80",
+      "combatSkill": "50",
+      "endurance": "50",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "–",
+      "perception": "60",
+      "protection": "D6",
+      "tenacity": "40",
+      "type": "Beast",
+      "actions": [
+        "Tail Strike",
+        "Venomous Gnawing",
+        "Constrict",
+        "Sharp Scales"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Shadow Assassin",
+      "page": 283,
+      "hp": 15,
+      "actionsPerTurn": "1♟",
+      "agility": "60",
+      "athletics": "40",
+      "combatSkill": "70",
+      "endurance": "50",
+      "evasion": "20",
+      "healthScaling": true,
+      "move": "2",
+      "number": "1",
+      "parry": "20",
+      "perception": "60",
+      "protection": "D4",
+      "tenacity": "80",
+      "type": "Astral",
+      "actions": [
+        "Shadow Step",
+        "Unseen Strike",
+        "Vanish",
+        "Shadow Blade"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Shadow Stalker",
+      "page": 284,
+      "hp": 15,
+      "actionsPerTurn": "1♟",
+      "agility": "40",
+      "athletics": "40",
+      "combatSkill": "40",
+      "endurance": "30",
+      "evasion": "20",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "–",
+      "perception": "60",
+      "protection": "D4",
+      "tenacity": "90",
+      "type": "Astral",
+      "actions": [
+        "Shadow Lash",
+        "Nightmarish Illusion",
+        "Shadowmeld",
+        "Shadow Rift"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Shipwreck Creepers",
+      "page": 285,
+      "hp": 10,
+      "actionsPerTurn": "1",
+      "agility": "50",
+      "athletics": "40",
+      "combatSkill": "50",
+      "endurance": "60",
+      "evasion": "10",
+      "healthScaling": false,
+      "move": "1",
+      "number": "3♟",
+      "parry": "–",
+      "perception": "40",
+      "protection": "D4",
+      "tenacity": "20",
+      "type": "Construct",
+      "actions": [
+        "Sudden Strike",
+        "Obliteration",
+        "Armored Stance",
+        "Detonate"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Skeleton",
+      "page": 286,
+      "hp": 12,
+      "actionsPerTurn": "1",
+      "agility": "20",
+      "athletics": "20",
+      "combatSkill": "50",
+      "endurance": "50",
+      "evasion": "–",
+      "healthScaling": false,
+      "move": "1",
+      "number": "1♟",
+      "parry": "10",
+      "perception": "50",
+      "protection": "D4",
+      "tenacity": "80",
+      "type": "Undead",
+      "actions": [
+        "Rusted Slash",
+        "Bone Rattle",
+        "Reassemble",
+        "Grasp from Beyond"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Sky Kraken",
+      "page": 287,
+      "hp": 25,
+      "actionsPerTurn": "1♟",
+      "agility": "20",
+      "athletics": "20",
+      "combatSkill": "60",
+      "endurance": "90",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "2",
+      "number": "1",
+      "parry": "–",
+      "perception": "40",
+      "protection": "D8",
+      "tenacity": "40",
+      "type": "Beast",
+      "actions": [
+        "Tentacle Strike",
+        "Grab",
+        "Whirlwind",
+        "Sky Drop"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Sky Ray",
+      "page": 288,
+      "hp": 18,
+      "actionsPerTurn": "1♟",
+      "agility": "80",
+      "athletics": "60",
+      "combatSkill": "60",
+      "endurance": "40",
+      "evasion": "20",
+      "healthScaling": true,
+      "move": "2",
+      "number": "1",
+      "parry": "–",
+      "perception": "40",
+      "protection": "D6",
+      "tenacity": "40",
+      "type": "Beast",
+      "actions": [
+        "Flyby Bite",
+        "Gust Blast",
+        "Dive Bomb",
+        "Sky Snatch"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Slime Beast",
+      "page": 289,
+      "hp": 14,
+      "actionsPerTurn": "1♟",
+      "agility": "20",
+      "athletics": "80",
+      "combatSkill": "60",
+      "endurance": "70",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "–",
+      "perception": "40",
+      "protection": "–",
+      "tenacity": "80",
+      "type": "Aberration",
+      "actions": [
+        "Acid Spray",
+        "Engulf",
+        "Split",
+        "Regenerate"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Snow Golem",
+      "page": 290,
+      "hp": 20,
+      "actionsPerTurn": "1♟",
+      "agility": "20",
+      "athletics": "80",
+      "combatSkill": "70",
+      "endurance": "70",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "Construct,",
+      "type": "",
+      "actions": [
+        "Icy Blast",
+        "Shape-shift",
+        "Blizzard",
+        "Frost Nova"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Snow Specter",
+      "page": 291,
+      "hp": 18,
+      "actionsPerTurn": "1♟",
+      "agility": "60",
+      "athletics": "30",
+      "combatSkill": "60",
+      "endurance": "70",
+      "evasion": "10",
+      "healthScaling": true,
+      "move": "Undead,",
+      "type": "",
+      "actions": [
+        "Frostbite",
+        "Icy Ambush",
+        "Winter's Grasp",
+        "Blizzard"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Spectral Panther",
+      "page": 292,
+      "hp": 18,
+      "actionsPerTurn": "1♟",
+      "agility": "60",
+      "athletics": "50",
+      "combatSkill": "60",
+      "endurance": "40",
+      "evasion": "10",
+      "healthScaling": true,
+      "move": "Undead,",
+      "type": "",
+      "actions": [
+        "Phantom Pounce",
+        "Ethereal Step",
+        "Wail of the Wild Dead",
+        "Haunting Rend"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Spectral Wraith",
+      "page": 293,
+      "hp": 15,
+      "actionsPerTurn": "1♟",
+      "agility": "40",
+      "athletics": "20",
+      "combatSkill": "60",
+      "endurance": "40",
+      "evasion": "10",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "–",
+      "perception": "60",
+      "protection": "D4",
+      "tenacity": "80",
+      "type": "Undead",
+      "actions": [
+        "Chill Touch",
+        "Haunting Presence",
+        "Phasing Strike",
+        "Wraithform"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Spirit Bear",
+      "page": 294,
+      "hp": 20,
+      "actionsPerTurn": "1♟",
+      "agility": "40",
+      "athletics": "60",
+      "combatSkill": "60",
+      "endurance": "40",
+      "evasion": "10",
+      "healthScaling": true,
+      "move": "Undead,",
+      "type": "",
+      "actions": [
+        "Earthquake Slam",
+        "Nature's Fury",
+        "Spirit Step",
+        "Ancestral Form"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Stone Sentinel",
+      "page": 295,
+      "hp": 20,
+      "actionsPerTurn": "1♟",
+      "agility": "20",
+      "athletics": "80",
+      "combatSkill": "60",
+      "endurance": "80",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "–",
+      "perception": "80",
+      "protection": "D10",
+      "tenacity": "40",
+      "type": "Construct",
+      "actions": [
+        "Stone Fists",
+        "Stone Spike",
+        "Stone Shield",
+        "Statue Form"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Storm Giant",
+      "page": 296,
+      "hp": 25,
+      "actionsPerTurn": "1♟",
+      "agility": "20",
+      "athletics": "80",
+      "combatSkill": "60",
+      "endurance": "80",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "Humanoid,",
+      "type": "",
+      "actions": [
+        "Gale Force Winds",
+        "Hailstorm",
+        "Thunderstorm",
+        "Hurricane"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "2",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Stormwolf",
+      "page": 297,
+      "hp": 18,
+      "actionsPerTurn": "1♟",
+      "agility": "60",
+      "athletics": "40",
+      "combatSkill": "60",
+      "endurance": "60",
+      "evasion": "10",
+      "healthScaling": true,
+      "move": "Beast,",
+      "type": "",
+      "actions": [
+        "Lightning Fang",
+        "Thunderclap Howl",
+        "Stormstep",
+        "Chain Spark"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Sun Reapers",
+      "page": 298,
+      "hp": 12,
+      "actionsPerTurn": "1",
+      "agility": "20",
+      "athletics": "20",
+      "combatSkill": "50",
+      "endurance": "50",
+      "evasion": "–",
+      "healthScaling": false,
+      "move": "Undead,",
+      "type": "",
+      "actions": [
+        "Scythe Swipe",
+        "Heat Wave",
+        "Soul Harvest",
+        "Blazing Strike"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Thorn Beast",
+      "page": 299,
+      "hp": 15,
+      "actionsPerTurn": "1♟",
+      "agility": "60",
+      "athletics": "20",
+      "combatSkill": "60",
+      "endurance": "60",
+      "evasion": "10",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "–",
+      "perception": "80",
+      "protection": "D4+1",
+      "tenacity": "30",
+      "type": "Beast",
+      "actions": [
+        "Razor Charge",
+        "Thorn Spray",
+        "Entangling Roots",
+        "Thorny Rampage"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Thunderbirds",
+      "page": 300,
+      "hp": 15,
+      "actionsPerTurn": "1",
+      "agility": "60",
+      "athletics": "40",
+      "combatSkill": "50",
+      "endurance": "40",
+      "evasion": "10",
+      "healthScaling": false,
+      "move": "Beast,",
+      "type": "",
+      "actions": [
+        "Thunderclap",
+        "Lightning Strike",
+        "Wind Gust",
+        "Thunderstorm"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Tidal Drake",
+      "page": 301,
+      "hp": 15,
+      "actionsPerTurn": "1♟",
+      "agility": "50",
+      "athletics": "30",
+      "combatSkill": "60",
+      "endurance": "40",
+      "evasion": "10",
+      "healthScaling": true,
+      "move": "Beast,",
+      "type": "",
+      "actions": [
+        "Hydro Burst",
+        "Tidal Wave",
+        "Torrential Rain",
+        "Flood Surge"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Tidal Troll",
+      "page": 302,
+      "hp": 20,
+      "actionsPerTurn": "1♟",
+      "agility": "30",
+      "athletics": "80",
+      "combatSkill": "50",
+      "endurance": "80",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "Humanoid,",
+      "type": "",
+      "actions": [
+        "Wet Pull",
+        "Crushing Grip",
+        "Water Blast",
+        "Tidal Fury"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Time Weaver",
+      "page": 303,
+      "hp": 10,
+      "actionsPerTurn": "1♟",
+      "agility": "40",
+      "athletics": "40",
+      "combatSkill": "50",
+      "endurance": "80",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "–",
+      "perception": "50",
+      "protection": "D4",
+      "tenacity": "80",
+      "type": "Humanoid",
+      "actions": [
+        "Time Acceleration",
+        "Time Deceleration",
+        "Temporal Shift",
+        "Time Warp"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Tunneling Horror",
+      "page": 304,
+      "hp": 15,
+      "actionsPerTurn": "1♟",
+      "agility": "20",
+      "athletics": "80",
+      "combatSkill": "50",
+      "endurance": "50",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "10",
+      "perception": "20",
+      "protection": "D8",
+      "tenacity": "40",
+      "type": "Beast",
+      "actions": [
+        "Tunneling Charge",
+        "Earthen Strike",
+        "Burrow",
+        "Tremor Sense"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Underworld Dragon",
+      "page": 305,
+      "hp": 25,
+      "actionsPerTurn": "1♟",
+      "agility": "40",
+      "athletics": "70",
+      "combatSkill": "70",
+      "endurance": "60",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "20",
+      "perception": "20",
+      "protection": "D8",
+      "tenacity": "60",
+      "type": "Beast",
+      "actions": [
+        "Talon Strike",
+        "Fire Breath",
+        "Deafening Roar",
+        "Shadow Clone"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Void Behemoth",
+      "page": 306,
+      "hp": 25,
+      "actionsPerTurn": "1♟",
+      "agility": "30",
+      "athletics": "40",
+      "combatSkill": "70",
+      "endurance": "60",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "20",
+      "perception": "20",
+      "protection": "D8",
+      "tenacity": "60",
+      "type": "Astral",
+      "actions": [
+        "Dimensional Blast",
+        "Portal Slam",
+        "Void Aura",
+        "Dimensional Rift"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Volcanic Wurm",
+      "page": 307,
+      "hp": 18,
+      "actionsPerTurn": "1♟",
+      "agility": "40",
+      "athletics": "60",
+      "combatSkill": "50",
+      "endurance": "70",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "Beast,",
+      "type": "",
+      "actions": [
+        "Lava Pool",
+        "Fiery Breath",
+        "Tremor",
+        "Molten Trail"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Warpstar",
+      "page": 308,
+      "hp": 12,
+      "actionsPerTurn": "1♟",
+      "agility": "40",
+      "athletics": "40",
+      "combatSkill": "60",
+      "endurance": "40",
+      "evasion": "–",
+      "healthScaling": true,
+      "move": "2",
+      "number": "1",
+      "parry": "–",
+      "perception": "60",
+      "protection": "D4",
+      "tenacity": "80",
+      "type": "Astral",
+      "actions": [
+        "Astral Blast",
+        "Nebula Shift",
+        "Void Warp",
+        "Star Collapse"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Whirlwind Wraith",
+      "page": 309,
+      "hp": 15,
+      "actionsPerTurn": "1♟",
+      "agility": "40",
+      "athletics": "40",
+      "combatSkill": "60",
+      "endurance": "40",
+      "evasion": "10",
+      "healthScaling": true,
+      "move": "2",
+      "number": "1",
+      "parry": "–",
+      "perception": "60",
+      "protection": "D4",
+      "tenacity": "70",
+      "type": "Undead",
+      "actions": [
+        "Razor Gale",
+        "Wind Blast",
+        "Enthralling Song",
+        "Storm Surge"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Winged Nagas",
+      "page": 310,
+      "hp": 12,
+      "actionsPerTurn": "1",
+      "agility": "50",
+      "athletics": "30",
+      "combatSkill": "60",
+      "endurance": "40",
+      "evasion": "10",
+      "healthScaling": false,
+      "move": "Humanoid,",
+      "type": "",
+      "actions": [
+        "Venomous Bite",
+        "Whirlwind Gust",
+        "Hypnotic Gaze",
+        "Tornado Strike"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "Winter Wyrm",
+      "page": 311,
+      "hp": 25,
+      "actionsPerTurn": "1♟",
+      "agility": "40",
+      "athletics": "80",
+      "combatSkill": "60",
+      "endurance": "60",
+      "evasion": "10",
+      "healthScaling": true,
+      "move": "1",
+      "number": "1",
+      "parry": "10",
+      "perception": "60",
+      "protection": "D8",
+      "tenacity": "40",
+      "type": "Beast",
+      "actions": [
+        "Frost Breath",
+        "Ice Tomb",
+        "Freeze",
+        "Winter's Fury"
+      ],
+      "rolls": [
+        "1-2",
+        "3-4",
+        "5",
+        "6"
+      ]
+    }
+  ]
+}
