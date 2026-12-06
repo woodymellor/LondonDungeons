@@ -1,7 +1,7 @@
 {
   "source": "Riftbreakers 2e, pp. 16–51",
   "rangeSystem": "Original abstract zones; utility ranges in metres or as specified",
-  "status": "180 indexed abilities; 135 effect summaries completed across nine Ways; Ritual, Shadow and Time pending",
+  "status": "All 180 indexed abilities have mechanical effect summaries; full accuracy audit pending",
   "cards": [
     {
       "id": "arcane-arcane-blast",
@@ -1637,7 +1637,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 43
+      "sourcePage": 43,
+      "effect": "Change an item's attack damage type until combat ends."
     },
     {
       "id": "ritual-bolster",
@@ -1648,7 +1649,8 @@
       "range": "0-1",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 43
+      "sourcePage": 43,
+      "effect": "Double the target's next ability effects where applicable; targeted abilities automatically hit."
     },
     {
       "id": "ritual-circle-of-protection",
@@ -1659,7 +1661,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 43
+      "sourcePage": 43,
+      "effect": "Friendly creatures including you in your current zone gain +1 Protection until combat ends. Circle stays in place; only one may be active."
     },
     {
       "id": "ritual-condense-aether",
@@ -1670,7 +1673,8 @@
       "range": "Self",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 44
+      "sourcePage": 44,
+      "effect": "Increase your available Aether by 1 until combat ends."
     },
     {
       "id": "ritual-negate-power",
@@ -1681,7 +1685,8 @@
       "range": "0-3",
       "action": "Standard Action",
       "defense": "Tenacity",
-      "sourcePage": 44
+      "sourcePage": 44,
+      "effect": "Target may only use its basic attack next turn."
     },
     {
       "id": "ritual-ritual-circle-cleanse",
@@ -1692,7 +1697,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 44
+      "sourcePage": 44,
+      "effect": "Create a circle in your zone until next turn that removes curses, poisons and debuffs from allies inside."
     },
     {
       "id": "ritual-ritual-circle-empower",
@@ -1703,7 +1709,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 44
+      "sourcePage": 44,
+      "effect": "Until combat ends, you and allies inside the circle in your current zone gain +2 damage on all attacks."
     },
     {
       "id": "ritual-summon-warpstar",
@@ -1714,7 +1721,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 44
+      "sourcePage": 44,
+      "effect": "Summon a Warpstar until combat ends; acts independently and obeys telepathic commands. See p. 308."
     },
     {
       "id": "ritual-air-sphere",
@@ -1725,7 +1733,8 @@
       "range": null,
       "action": null,
       "defense": null,
-      "sourcePage": 45
+      "sourcePage": 45,
+      "effect": "Moving bubble of breathable air excludes toxic gases and liquids, allowing occupants to breathe underwater or in toxic environments."
     },
     {
       "id": "ritual-create-entrance",
@@ -1736,7 +1745,8 @@
       "range": null,
       "action": null,
       "defense": null,
-      "sourcePage": 45
+      "sourcePage": 45,
+      "effect": "Open a passage through a wall."
     },
     {
       "id": "ritual-disenchant-magic-item",
@@ -1747,7 +1757,8 @@
       "range": null,
       "action": null,
       "defense": null,
-      "sourcePage": 45
+      "sourcePage": 45,
+      "effect": "Destroy a magic item to recover aetheryte equal to its price."
     },
     {
       "id": "ritual-enhance-personality",
@@ -1758,7 +1769,8 @@
       "range": null,
       "action": null,
       "defense": null,
-      "sourcePage": 45
+      "sourcePage": 45,
+      "effect": "Gain Advantage on Manipulation checks for 8 hours."
     },
     {
       "id": "ritual-eye-of-loz",
@@ -1769,7 +1781,8 @@
       "range": null,
       "action": null,
       "defense": null,
-      "sourcePage": 45
+      "sourcePage": 45,
+      "effect": "See through a floating eye visible only to you; maximum altitude 300 m and distance 500 m. Only one active."
     },
     {
       "id": "ritual-identify-magic-item",
@@ -1780,7 +1793,8 @@
       "range": null,
       "action": null,
       "defense": null,
-      "sourcePage": 45
+      "sourcePage": 45,
+      "effect": "Discover an item's powers so you can use it."
     },
     {
       "id": "ritual-modify-reality",
@@ -1791,7 +1805,8 @@
       "range": null,
       "action": null,
       "defense": null,
-      "sourcePage": 45
+      "sourcePage": 45,
+      "effect": "Gain +10 Luck for 8 hours."
     },
     {
       "id": "shadow-backstab",
@@ -1802,7 +1817,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 46
+      "sourcePage": 46,
+      "effect": "Free melee Weapon Strike; if Concealed, automatically score a critical strike."
     },
     {
       "id": "shadow-create-opening",
@@ -1813,7 +1829,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 46
+      "sourcePage": 46,
+      "effect": "Free melee Weapon Strike; on success deal normal damage and allow a friendly character a free attack against the same target."
     },
     {
       "id": "shadow-expose-weakness",
@@ -1824,7 +1841,8 @@
       "range": "0-1",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 46
+      "sourcePage": 46,
+      "effect": "Friendly characters gain +20 on attack checks against chosen target for D4+1 rounds."
     },
     {
       "id": "shadow-graceful-strike",
@@ -1835,7 +1853,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 47
+      "sourcePage": 47,
+      "effect": "Free melee Weapon Strike; escape Restrained if applicable, then optionally move to an adjacent zone."
     },
     {
       "id": "shadow-fatal-shot",
@@ -1846,7 +1865,8 @@
       "range": "As weapon",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 47
+      "sourcePage": 47,
+      "effect": "Free Weapon Strike; if you began your turn Concealed, attack is undefendable and critical."
     },
     {
       "id": "shadow-focused-evasion",
@@ -1857,7 +1877,8 @@
       "range": "Self",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 47
+      "sourcePage": 47,
+      "effect": "Gain +10 Parry against chosen target's attacks until next turn."
     },
     {
       "id": "shadow-gouge",
@@ -1868,7 +1889,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 47
+      "sourcePage": 47,
+      "effect": "Free melee Weapon Strike; on success deal normal damage and Blind target for 2 rounds."
     },
     {
       "id": "shadow-hidden-blade",
@@ -1879,7 +1901,8 @@
       "range": "0-1",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 47
+      "sourcePage": 47,
+      "effect": "Pass Agility to deal D6 Piercing to target."
     },
     {
       "id": "shadow-shadow-jump",
@@ -1890,7 +1913,8 @@
       "range": "0-2",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 47
+      "sourcePage": 47,
+      "effect": "Teleport to target's shadow, automatically disengage and become Concealed."
     },
     {
       "id": "shadow-strike-from-the-shadows",
@@ -1901,7 +1925,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 47
+      "sourcePage": 47,
+      "effect": "Free melee Weapon Strike; on hit deal normal damage and optionally check Stealth to become Concealed."
     },
     {
       "id": "shadow-terrifying-strike",
@@ -1912,7 +1937,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 48
+      "sourcePage": 48,
+      "effect": "Free melee Weapon Strike; on success target must pass Tenacity or become Frightened (20)."
     },
     {
       "id": "shadow-toxic-nova",
@@ -1923,7 +1949,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": "Endurance",
-      "sourcePage": 48
+      "sourcePage": 48,
+      "effect": "All targets in range become Poisoned (2)."
     },
     {
       "id": "shadow-vanish",
@@ -1934,7 +1961,8 @@
       "range": "Self",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 48
+      "sourcePage": 48,
+      "effect": "Become Concealed; next attack deals extra D6 Piercing."
     },
     {
       "id": "shadow-controlled-fall",
@@ -1945,7 +1973,8 @@
       "range": null,
       "action": null,
       "defense": null,
-      "sourcePage": 48
+      "sourcePage": 48,
+      "effect": "Float safely down instead of falling."
     },
     {
       "id": "shadow-shadow-s-blessing",
@@ -1956,7 +1985,8 @@
       "range": null,
       "action": null,
       "defense": null,
-      "sourcePage": 48
+      "sourcePage": 48,
+      "effect": "Gain +5 Luck for 2 hours; cannot stack with itself."
     },
     {
       "id": "time-accelerate",
@@ -1967,7 +1997,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 49
+      "sourcePage": 49,
+      "effect": "Target gains +2 Aether per round for 4 rounds."
     },
     {
       "id": "time-chrono-cascade",
@@ -1978,7 +2009,8 @@
       "range": "0-1",
       "action": "Standard Action",
       "defense": "Tenacity (Demanding)",
-      "sourcePage": 49
+      "sourcePage": 49,
+      "effect": "All targets in chosen zone take D6 Psychic and become Dazed for 2 rounds."
     },
     {
       "id": "time-counter",
@@ -1989,7 +2021,8 @@
       "range": "0-2",
       "action": "Reaction",
       "defense": null,
-      "sourcePage": 49
+      "sourcePage": 49,
+      "effect": "Cancel target's last action."
     },
     {
       "id": "time-desynchronize",
@@ -2000,7 +2033,8 @@
       "range": "0-1",
       "action": "Reaction",
       "defense": null,
-      "sourcePage": 50
+      "sourcePage": 50,
+      "effect": "Suspend a friendly ability before it takes effect; trigger it later at any moment."
     },
     {
       "id": "time-hasten-healing",
@@ -2011,7 +2045,8 @@
       "range": "0-1",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 50
+      "sourcePage": 50,
+      "effect": "Double target's ongoing healing effects."
     },
     {
       "id": "time-hold",
@@ -2022,7 +2057,8 @@
       "range": "0-1",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 50
+      "sourcePage": 50,
+      "effect": "Target becomes Restrained."
     },
     {
       "id": "time-re-do",
@@ -2033,7 +2069,8 @@
       "range": "0",
       "action": "Reaction",
       "defense": null,
-      "sourcePage": 50
+      "sourcePage": 50,
+      "effect": "Target ally rerolls a failed check."
     },
     {
       "id": "time-temporal-displacement",
@@ -2044,7 +2081,8 @@
       "range": "0-1",
       "action": "Standard Action",
       "defense": "Tenacity (Demanding)",
-      "sourcePage": 50
+      "sourcePage": 50,
+      "effect": "Target loses its turn."
     },
     {
       "id": "time-time-buffer",
@@ -2055,7 +2093,8 @@
       "range": "Self",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 50
+      "sourcePage": 50,
+      "effect": "Gain D4 Protection until combat ends; does not stack with similar abilities."
     },
     {
       "id": "time-time-mirage",
@@ -2066,7 +2105,8 @@
       "range": "0-2",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 50
+      "sourcePage": 50,
+      "effect": "Target gains +10 Parry until your next turn."
     },
     {
       "id": "time-undo-harm",
@@ -2077,7 +2117,8 @@
       "range": "0-3",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 50
+      "sourcePage": 50,
+      "effect": "Reverse all damage target received last round."
     },
     {
       "id": "time-undo-training",
@@ -2088,7 +2129,8 @@
       "range": "0-1",
       "action": "Standard Action",
       "defense": "Tenacity",
-      "sourcePage": 51
+      "sourcePage": 51,
+      "effect": "Target suffers −10 Combat Skill until your next turn."
     },
     {
       "id": "time-wither",
@@ -2099,7 +2141,8 @@
       "range": "0-1",
       "action": "Standard Action",
       "defense": "Tenacity",
-      "sourcePage": 51
+      "sourcePage": 51,
+      "effect": "Target becomes Cursed and takes 1 Psychic per round for D4+1 rounds."
     },
     {
       "id": "time-influence-future",
@@ -2110,7 +2153,8 @@
       "range": null,
       "action": null,
       "defense": null,
-      "sourcePage": 51
+      "sourcePage": 51,
+      "effect": "Gain +5 Luck for 12 hours; source specifies one use only."
     },
     {
       "id": "time-read-past",
@@ -2121,7 +2165,8 @@
       "range": null,
       "action": null,
       "defense": null,
-      "sourcePage": 51
+      "sourcePage": 51,
+      "effect": "Discover a magic item's powers so you can use it."
     }
   ]
 }
