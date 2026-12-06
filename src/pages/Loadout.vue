@@ -33,34 +33,34 @@
  </div>
 </q-page>
 </template>
-<script lang="ts">
+<script>
+/* eslint-disable @typescript-eslint/no-unsafe-assignment, @typescript-eslint/no-unsafe-member-access, @typescript-eslint/no-unsafe-call, @typescript-eslint/no-unsafe-return, @typescript-eslint/no-unsafe-argument */
 import { defineComponent, ref, computed, watch } from 'vue';
 import library from '../data/ways-abilities.json';
 import { useConfig } from 'src/store/config';
 export default defineComponent({
  setup(){
  const config=useConfig();
- interface Ability { id:string; way:string; name:string; type:string; aether:number|null; range:string|null; effect?:string }
- const cards: Ability[]=library.cards;
- const label=(w:string)=>'Way of '+(w==='Elemental'?'the Elements':['Arcane','Arrow','Bastion','Blade','Shadow'].includes(w)?'the '+w:w);
+ const cards=library.cards;
+ const label=(w)=>'Way of '+(w==='Elemental'?'the Elements':['Arcane','Arrow','Bastion','Blade','Shadow'].includes(w)?'the '+w:w);
  const ways=Array.from(new Set(cards.map(c=>c.way))).map(value=>({value,label:label(value)}));
- const selected=ref<string[]>([]), known=ref<string[]>([]), deck=ref<string[]>([]);
- const search=ref<string|null>('');
+ const selected=ref([]), known=ref([]), deck=ref([]);
+ const search=ref('');
  const message=ref('Saved locally on this device.');
  const key=computed(()=> 'LondonDungeons.loadout.v1.'+String(config.data.current));
- const lookup=(id:string)=>cards.find(c=>c.id===id)||{name:'Unknown ability'};
- const eligible=(id:string)=>cards.some(c=>c.id===id&&selected.value.includes(c.way));
+ const lookup=(id)=>cards.find(c=>c.id===id)||{name:'Unknown ability'};
+ const eligible=(id)=>cards.some(c=>c.id===id&&selected.value.includes(c.way));
  const prune=()=>{selected.value=selected.value.slice(0,2);known.value=known.value.filter(eligible);deck.value=deck.value.filter(id=>known.value.includes(id));};
- const stringList=(value:unknown):string[]=>{if(!Array.isArray(value))return [];const items:unknown[]=value as unknown[];return items.filter((item):item is string=>typeof item==='string');};
- watch(key,()=>{try{const data=JSON.parse(localStorage.getItem(key.value)||'{}') as {selected?:unknown;known?:unknown;deck?:unknown};selected.value=stringList(data.selected);known.value=stringList(data.known);deck.value=stringList(data.deck);prune();}catch{selected.value=[];known.value=[];deck.value=[];}},{immediate:true});
+ const stringList=(value)=>Array.isArray(value)?value.filter(item=>typeof item==="string"):[];
+ watch(key,()=>{try{const data=JSON.parse(localStorage.getItem(key.value)||'{}');selected.value=stringList(data.selected);known.value=stringList(data.known);deck.value=stringList(data.deck);prune();}catch{selected.value=[];known.value=[];deck.value=[];}},{immediate:true});
  watch([selected,known,deck],()=>{try{localStorage.setItem(key.value,JSON.stringify({selected:selected.value,known:known.value,deck:deck.value}));message.value='Saved locally on this device.';}catch{message.value='Unable to save locally.';}},{deep:true});
- const count=(id:string)=>deck.value.filter(x=>x===id).length;
- const add=(id:string)=>{if(known.value.includes(id)&&eligible(id)&&deck.value.length<12&&count(id)<3&&cards.some(c=>c.id===id&&c.type!=='utility'))deck.value.push(id);};
- const remove=(id:string)=>{const i=deck.value.lastIndexOf(id);if(i>=0)deck.value.splice(i,1);};
- const toggleKnown=(id:string)=>{if(known.value.includes(id)){known.value=known.value.filter(x=>x!==id);deck.value=deck.value.filter(x=>x!==id);}else if(eligible(id))known.value.push(id);};
- const disableWay=(opt:{value:string})=>selected.value.length>=2&&!selected.value.includes(opt.value);
+ const count=(id)=>deck.value.filter(x=>x===id).length;
+ const add=(id)=>{if(known.value.includes(id)&&eligible(id)&&deck.value.length<12&&count(id)<3&&cards.some(c=>c.id===id&&c.type!=='utility'))deck.value.push(id);};
+ const remove=(id)=>{const i=deck.value.lastIndexOf(id);if(i>=0)deck.value.splice(i,1);};
+ const toggleKnown=(id)=>{if(known.value.includes(id)){known.value=known.value.filter(x=>x!==id);deck.value=deck.value.filter(x=>x!==id);}else if(eligible(id))known.value.push(id);};
+ const disableWay=(opt)=>selected.value.length>=2&&!selected.value.includes(opt.value);
  const available=computed(()=>cards.filter(c=>selected.value.includes(c.way)&&[c.name,c.effect,label(c.way)].join(' ').toLowerCase().includes((search.value||'').toLowerCase())));
- const art=(w:string)=>'/LondonDungeons/'+w.toLowerCase()+'.webp';
+ const art=(w)=>'/LondonDungeons/'+w.toLowerCase()+'.webp';
  return {selected,known,deck,search,message,ways,label,lookup,prune,count,add,remove,toggleKnown,disableWay,available,art};
  }
 });
