@@ -40,7 +40,8 @@ import { useConfig } from 'src/store/config';
 export default defineComponent({
  setup(){
  const config=useConfig();
- const cards=library.cards;
+ interface Ability { id:string; way:string; name:string; type:string; aether:number|null; range:string|null; effect?:string }
+ const cards: Ability[]=library.cards;
  const label=(w:string)=>'Way of '+(w==='Elemental'?'the Elements':['Arcane','Arrow','Bastion','Blade','Shadow'].includes(w)?'the '+w:w);
  const ways=Array.from(new Set(cards.map(c=>c.way))).map(value=>({value,label:label(value)}));
  const selected=ref<string[]>([]), known=ref<string[]>([]), deck=ref<string[]>([]);
@@ -50,7 +51,7 @@ export default defineComponent({
  const lookup=(id:string)=>cards.find(c=>c.id===id)||{name:'Unknown ability'};
  const eligible=(id:string)=>cards.some(c=>c.id===id&&selected.value.includes(c.way));
  const prune=()=>{selected.value=selected.value.slice(0,2);known.value=known.value.filter(eligible);deck.value=deck.value.filter(id=>known.value.includes(id));};
- const stringList=(value:unknown):string[]=>Array.isArray(value)?value.filter((item:unknown):item is string=>typeof item==='string'):[];
+ const stringList=(value:unknown):string[]=>{if(!Array.isArray(value))return [];const items:unknown[]=value as unknown[];return items.filter((item):item is string=>typeof item==='string');};
  watch(key,()=>{try{const data=JSON.parse(localStorage.getItem(key.value)||'{}') as {selected?:unknown;known?:unknown;deck?:unknown};selected.value=stringList(data.selected);known.value=stringList(data.known);deck.value=stringList(data.deck);prune();}catch{selected.value=[];known.value=[];deck.value=[];}},{immediate:true});
  watch([selected,known,deck],()=>{try{localStorage.setItem(key.value,JSON.stringify({selected:selected.value,known:known.value,deck:deck.value}));message.value='Saved locally on this device.';}catch{message.value='Unable to save locally.';}},{deep:true});
  const count=(id:string)=>deck.value.filter(x=>x===id).length;
