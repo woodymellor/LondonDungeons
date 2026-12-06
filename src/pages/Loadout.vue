@@ -19,7 +19,7 @@
  <q-linear-progress :value="aether/10" color="cyan" class="q-mb-md"/>
  <div class="hand-grid">
  <q-card v-for="slot in hand" :key="slot" flat bordered class="ability">
- <img v-if="combatCard(slot).way" :src="art(combatCard(slot).way)" :alt="combatCard(slot).way"/>
+ <img :key="combatCard(slot).way" :src="art(combatCard(slot).way || 'Blade')" :alt="combatCard(slot).name"/>
  <q-card-section class="q-pa-sm"><div class="text-caption">{{ combatCard(slot).type }} · {{ combatCard(slot).aether }} Aether</div><div class="name">{{ combatCard(slot).name }}</div><div class="text-caption">Range: {{ combatCard(slot).range || '—' }}</div><div class="q-mt-sm">{{ combatCard(slot).effect }}</div></q-card-section>
  <q-card-actions><q-btn flat color="cyan" label="Play" :disable="pending!==null||aether<combatCard(slot).aether" @click="play(slot)"/><q-btn flat label="Discard" :disable="pending!==null" @click="discard(slot)"/></q-card-actions>
  </q-card>
@@ -79,7 +79,7 @@ export default defineComponent({
  const available=computed(()=>cards.filter(c=>selected.value.includes(c.way)&&[c.name,c.effect,label(c.way)].join(' ').toLowerCase().includes((search.value||'').toLowerCase())));
  const art=(w)=>`/LondonDungeons/${String(w).toLowerCase()}.webp`;
  const active=ref(false), round=ref(0), aether=ref(10), hand=ref([]), combatDeck=ref([]), pending=ref(null), combatLog=ref('');
- const weapon={name:'Weapon Strike',way:'',type:'combat',aether:3,range:'Weapon range',effect:'Resolve using your equipped weapon. Cost provisional until equipment integration.'};
+ const weapon={name:'Weapon Strike',way:'Blade',type:'combat',aether:3,range:'Weapon range',effect:'Resolve using your equipped weapon. Cost provisional until equipment integration.'};
  const combatCard=(slot)=>combatDeck.value[slot]==='__weapon__'?weapon:cards.find(c=>c.id===combatDeck.value[slot])||weapon;
  const draw=()=>{while(hand.value.length<5){const availableSlots=combatDeck.value.map((id,index)=>index).filter(index=>combatDeck.value[index]!==null&&!hand.value.includes(index));if(!availableSlots.length)break;hand.value.push(availableSlots[Math.floor(Math.random()*availableSlots.length)]);}};
  const startCombat=()=>{if(deck.value.length!==12)return;combatDeck.value=[...deck.value];hand.value=[];round.value=1;aether.value=10;pending.value=null;active.value=true;draw();combatLog.value='Combat started. Draw five cards.';};
