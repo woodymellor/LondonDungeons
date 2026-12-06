@@ -18,10 +18,10 @@
  <div class="row items-center q-my-sm"><div class="text-subtitle1 col">Aether {{ aether }}/10</div><q-btn color="primary" label="Next round" :disable="pending!==null" @click="nextRound"/></div>
  <q-linear-progress :value="aether/10" color="cyan" class="q-mb-md"/>
  <div class="hand-grid">
- <q-card v-for="slot in hand" :key="slot" flat bordered class="ability">
+ <q-card v-for="slot in hand" :key="slot" flat bordered class="ability" :class="{ spent: spent.includes(slot) }">
  <img :key="combatCard(slot).way" :src="art(combatCard(slot).way || 'Blade')" :alt="combatCard(slot).name"/>
  <q-card-section class="q-pa-sm"><div class="text-caption">{{ combatCard(slot).type }} · {{ combatCard(slot).aether }} Aether</div><div class="name">{{ combatCard(slot).name }}</div><div class="text-caption">Range: {{ combatCard(slot).range || '—' }}</div><div class="q-mt-sm">{{ combatCard(slot).effect }}</div></q-card-section>
- <q-card-actions><q-btn flat color="cyan" label="Play" :disable="pending!==null||aether<combatCard(slot).aether" @click="play(slot)"/><q-btn flat label="Discard" :disable="pending!==null" @click="discard(slot)"/></q-card-actions>
+ <q-card-actions><q-btn flat color="cyan" label="Play" :disable="spent.includes(slot)||pending!==null||aether<combatCard(slot).aether" @click="play(slot)"/><q-btn flat label="Discard" :disable="spent.includes(slot)||pending!==null" @click="discard(slot)"/></q-card-actions>
  </q-card>
  </div>
  <div v-if="pending!==null" class="q-pa-sm q-mt-sm">Prime ability outcome: <q-btn flat color="positive" label="Success" @click="resolvePrime(true)"/><q-btn flat color="negative" label="Failure" @click="resolvePrime(false)"/></div>
@@ -79,21 +79,24 @@ export default defineComponent({
  const available=computed(()=>cards.filter(c=>selected.value.includes(c.way)&&[c.name,c.effect,label(c.way)].join(' ').toLowerCase().includes((search.value||'').toLowerCase())));
  const art=(w)=>`/LondonDungeons/${String(w).toLowerCase()}.webp`;
  const active=ref(false), round=ref(0), aether=ref(10), hand=ref([]), combatDeck=ref([]), pending=ref(null), combatLog=ref('');
+ const spent=ref([]), snapshots=ref({});
  const weapon={name:'Weapon Strike',way:'Blade',type:'combat',aether:3,range:'Weapon range',effect:'Resolve using your equipped weapon. Cost provisional until equipment integration.'};
- const combatCard=(slot)=>combatDeck.value[slot]==='__weapon__'?weapon:cards.find(c=>c.id===combatDeck.value[slot])||weapon;
+ const liveCard=(slot)=>combatDeck.value[slot]==='__weapon__'?weapon:cards.find(c=>c.id===combatDeck.value[slot])||weapon;
+ const combatCard=(slot)=>snapshots.value[slot]||liveCard(slot);
  const draw=()=>{while(hand.value.length<5){const availableSlots=combatDeck.value.map((id,index)=>index).filter(index=>combatDeck.value[index]!==null&&!hand.value.includes(index));if(!availableSlots.length)break;hand.value.push(availableSlots[Math.floor(Math.random()*availableSlots.length)]);}};
- const startCombat=()=>{if(deck.value.length!==12)return;combatDeck.value=[...deck.value];hand.value=[];round.value=1;aether.value=10;pending.value=null;active.value=true;draw();combatLog.value='Combat started. Draw five cards.';};
- const endCombat=()=>{active.value=false;pending.value=null;hand.value=[];combatDeck.value=[];};
- const discard=(slot)=>{hand.value=hand.value.filter(x=>x!==slot);};
- const play=(slot)=>{const card=combatCard(slot);if(pending.value!==null||!hand.value.includes(slot)||aether.value<card.aether)return;aether.value-=card.aether;discard(slot);combatLog.value=String(card.name)+' played.';if(card.type==='prime')pending.value=slot;};
+ const startCombat=()=>{if(deck.value.length!==12)return;combatDeck.value=[...deck.value];hand.value=[];spent.value=[];snapshots.value={};round.value=1;aether.value=10;pending.value=null;active.value=true;draw();combatLog.value='Combat started. Draw five cards.';};
+ const endCombat=()=>{active.value=false;pending.value=null;hand.value=[];spent.value=[];snapshots.value={};combatDeck.value=[];};
+ const discard=(slot)=>{if(spent.value.includes(slot))return;snapshots.value[slot]=liveCard(slot);spent.value.push(slot);};
+ const play=(slot)=>{const card=combatCard(slot);if(spent.value.includes(slot)||pending.value!==null||!hand.value.includes(slot)||aether.value<card.aether)return;aether.value-=card.aether;discard(slot);combatLog.value=String(card.name)+' played.';if(card.type==='prime')pending.value=slot;};
  const resolvePrime=(success)=>{if(pending.value===null)return;const slot=pending.value,id=combatDeck.value[slot];if(success){combatDeck.value=combatDeck.value.map(x=>x===id?'__weapon__':x);combatLog.value='Prime succeeded: all copies replaced by Weapon Strike.';}else{combatDeck.value[slot]=null;combatLog.value='Prime failed: one copy removed for this combat.';}pending.value=null;};
- const nextRound=()=>{if(pending.value!==null)return;round.value+=1;aether.value=10;draw();combatLog.value='Aether restored; hand replenished.';};
+ const nextRound=()=>{if(pending.value!==null)return;hand.value=hand.value.filter(slot=>!spent.value.includes(slot));spent.value=[];snapshots.value={};round.value+=1;aether.value=10;draw();combatLog.value='Aether restored; hand replenished.';};
  watch(key,endCombat);
- return {selected,known,deck,search,message,ways,label,lookup,prune,count,add,remove,toggleKnown,disableWay,available,art,active,round,aether,hand,pending,combatLog,combatCard,startCombat,endCombat,discard,play,resolvePrime,nextRound};
+ return {selected,known,deck,search,message,ways,label,lookup,prune,count,add,remove,toggleKnown,disableWay,available,art,active,round,aether,hand,spent,pending,combatLog,combatCard,startCombat,endCombat,discard,play,resolvePrime,nextRound};
  }
 });
 </script>
 <style scoped>
 .slots{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:6px}.slot{display:flex;align-items:center;gap:8px;background:#252a38;color:#eee9df;padding:7px;border-radius:6px;min-height:48px}.slot span:nth-child(2){flex:1;font-size:12px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px}.ability{background:#171b24;color:#eee9df;border-color:#75664d;overflow:hidden;display:flex;flex-direction:column}.ability img{width:100%;height:120px;object-fit:cover}.ability .q-card__section{flex:1;font-size:13px}.name{font-family:Georgia,serif;font-weight:bold;font-size:17px;color:#e2cda4}
 .combat-panel{border:1px solid #75664d;border-radius:8px;background:#222733}.hand-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:8px}
+.ability.spent{filter:grayscale(1);opacity:.45;}.ability.spent .q-card__actions{pointer-events:none;}
 </style>
