@@ -1,7 +1,7 @@
 {
   "source": "Riftbreakers 2e, pp. 16–51",
   "rangeSystem": "Original abstract zones; utility ranges in metres or as specified",
-  "status": "180 indexed abilities; Arcane effects reviewed; remaining effects pending",
+  "status": "180 indexed abilities; Arcane, Arrow and Bastion effects reviewed; remaining effects pending",
   "cards": [
     {
       "id": "arcane-arcane-blast",
@@ -193,7 +193,8 @@
       "range": "As weapon",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 19
+      "sourcePage": 19,
+      "effect": "Next ranged attack: +40 to attack check."
     },
     {
       "id": "arrow-backflip",
@@ -204,7 +205,8 @@
       "range": "Self",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 19
+      "sourcePage": 19,
+      "effect": "Disengage automatically; +10 Agility until next turn."
     },
     {
       "id": "arrow-charged-projectile",
@@ -215,7 +217,8 @@
       "range": "As weapon",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 19
+      "sourcePage": 19,
+      "effect": "Free ranged Weapon Strike; on hit deal 3D8 Arcane."
     },
     {
       "id": "arrow-confusing-shot",
@@ -226,7 +229,8 @@
       "range": "As weapon",
       "action": "Standard Action",
       "defense": "Agility (Demanding)",
-      "sourcePage": 20
+      "sourcePage": 20,
+      "effect": "Stun target for 1 round."
     },
     {
       "id": "arrow-evasion",
@@ -237,7 +241,8 @@
       "range": null,
       "action": "Reaction",
       "defense": null,
-      "sourcePage": 20
+      "sourcePage": 20,
+      "effect": "Avoid one attack entirely; attacker becomes Prone."
     },
     {
       "id": "arrow-evasive-shot",
@@ -248,7 +253,8 @@
       "range": "As weapon",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 20
+      "sourcePage": 20,
+      "effect": "Free ranged Weapon Strike; on hit deal weapon damage and gain +10 Agility until next turn."
     },
     {
       "id": "arrow-infuriating-shot",
@@ -259,7 +265,8 @@
       "range": "As weapon",
       "action": "Standard Action",
       "defense": "Agility",
-      "sourcePage": 20
+      "sourcePage": 20,
+      "effect": "Free ranged Weapon Strike against an enemy engaged with an ally; if damaged, enemy must attack you for D4 rounds."
     },
     {
       "id": "arrow-lightning-strikes",
@@ -270,7 +277,8 @@
       "range": "As weapon",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 20
+      "sourcePage": 20,
+      "effect": "Free ranged Weapon Strike; on hit gain another free Weapon Strike at half damage."
     },
     {
       "id": "arrow-mark",
@@ -281,7 +289,8 @@
       "range": "0-3",
       "action": "Standard Action",
       "defense": "Tenacity (Demanding)",
-      "sourcePage": 20
+      "sourcePage": 20,
+      "effect": "Target takes +1 damage from every source until combat ends."
     },
     {
       "id": "arrow-toxic-shot",
@@ -292,7 +301,8 @@
       "range": "As weapon",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 20
+      "sourcePage": 20,
+      "effect": "Free ranged Weapon Strike; on hit apply Poisoned (2)."
     },
     {
       "id": "arrow-twin-shots",
@@ -303,7 +313,8 @@
       "range": "As weapon",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 21
+      "sourcePage": 21,
+      "effect": "Two free ranged Weapon Strikes against one target, each at −10 to hit."
     },
     {
       "id": "arrow-volley",
@@ -314,7 +325,8 @@
       "range": "0-1",
       "action": "Standard Action",
       "defense": "Agility",
-      "sourcePage": 21
+      "sourcePage": 21,
+      "effect": "Successful Ranged Weapons check deals weapon damage to all targets in range."
     },
     {
       "id": "arrow-warning",
@@ -325,7 +337,8 @@
       "range": "0-1",
       "action": "Reaction",
       "defense": null,
-      "sourcePage": 21
+      "sourcePage": 21,
+      "effect": "An ally rerolls a failed check."
     },
     {
       "id": "arrow-weakening-shot",
@@ -336,7 +349,8 @@
       "range": "As weapon",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 21
+      "sourcePage": 21,
+      "effect": "Free ranged Weapon Strike; on hit target suffers −10 to all actions until combat ends."
     },
     {
       "id": "arrow-set-trap",
@@ -347,7 +361,8 @@
       "range": null,
       "action": null,
       "defense": null,
-      "sourcePage": 21
+      "sourcePage": 21,
+      "effect": "Place a trap dealing 2D6 Arcane to whoever triggers it."
     },
     {
       "id": "bastion-brace",
@@ -358,7 +373,8 @@
       "range": "Self",
       "action": "Reaction",
       "defense": null,
-      "sourcePage": 22
+      "sourcePage": 22,
+      "effect": "Reduce damage from one incoming attack by D6."
     },
     {
       "id": "bastion-covering-strike",
@@ -369,7 +385,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 22
+      "sourcePage": 22,
+      "effect": "Free Weapon Strike against enemy engaged in melee with ally; deal weapon damage and ally may disengage freely."
     },
     {
       "id": "bastion-enlarge",
@@ -380,7 +397,8 @@
       "range": "Self",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 22
+      "sourcePage": 22,
+      "effect": "Grow 1 m and 100 kg; +5 temporary HP, +20 Athletics and +D4 melee damage for D6+1 rounds."
     },
     {
       "id": "bastion-never-surrender",
@@ -391,7 +409,8 @@
       "range": "Self",
       "action": "Reaction",
       "defense": null,
-      "sourcePage": 23
+      "sourcePage": 23,
+      "effect": "Ignore a single damage instance that would reduce you to 0 HP while taking damage for an ally."
     },
     {
       "id": "bastion-parry-counter",
@@ -402,7 +421,8 @@
       "range": "0",
       "action": "Reaction",
       "defense": null,
-      "sourcePage": 23
+      "sourcePage": 23,
+      "effect": "After an enemy fails an attack against you, make a free melee Weapon Strike against them."
     },
     {
       "id": "bastion-recover",
@@ -413,7 +433,8 @@
       "range": "Self",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 23
+      "sourcePage": 23,
+      "effect": "Heal 2 HP per round until full or combat ends."
     },
     {
       "id": "bastion-revenge",
@@ -424,7 +445,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 23
+      "sourcePage": 23,
+      "effect": "Targets in range must attack you until your next turn; react with a free melee Weapon Strike against each that does."
     },
     {
       "id": "bastion-rush-into-combat",
@@ -435,7 +457,8 @@
       "range": "0-1",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 23
+      "sourcePage": 23,
+      "effect": "While not engaged, charge into engagement; target takes 2D8 Bludgeoning and becomes Prone."
     },
     {
       "id": "bastion-savage-blow",
@@ -446,7 +469,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 23
+      "sourcePage": 23,
+      "effect": "Free melee Weapon Strike; +8 damage on hit."
     },
     {
       "id": "bastion-shield-slam",
@@ -457,7 +481,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": "Agility",
-      "sourcePage": 23
+      "sourcePage": 23,
+      "effect": "Requires shield. Deal D4+1 damage; +10 Parry until next round."
     },
     {
       "id": "bastion-shield-wall",
@@ -468,7 +493,8 @@
       "range": "Self",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 24
+      "sourcePage": 24,
+      "effect": "Requires shield. Reduce incoming damage by 1 until combat ends."
     },
     {
       "id": "bastion-sword-board",
@@ -479,7 +505,8 @@
       "range": "0",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 24
+      "sourcePage": 24,
+      "effect": "Requires shield. Free melee Weapon Strike; on hit follow with free shield attack dealing D6."
     },
     {
       "id": "bastion-taunt",
@@ -490,7 +517,8 @@
       "range": "0-1",
       "action": "Standard Action",
       "defense": "Tenacity",
-      "sourcePage": 24
+      "sourcePage": 24,
+      "effect": "For D4+1 rounds target suffers −20 to attacks excluding you; cannot reapply while active."
     },
     {
       "id": "bastion-unrelenting-strength",
@@ -501,7 +529,8 @@
       "range": "Self",
       "action": "Standard Action",
       "defense": null,
-      "sourcePage": 24
+      "sourcePage": 24,
+      "effect": "Gain 2D6 temporary HP until combat ends."
     },
     {
       "id": "bastion-willing-sacrifice",
@@ -512,7 +541,8 @@
       "range": "0",
       "action": "Reaction",
       "defense": null,
-      "sourcePage": 24
+      "sourcePage": 24,
+      "effect": "Swap positions with ally and take their incoming attack; +1 Protection until combat ends."
     },
     {
       "id": "blade-bladestorm",
